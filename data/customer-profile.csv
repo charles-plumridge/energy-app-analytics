@@ -1,0 +1,3001 @@
+customer_id,tariff_type,payment_method,estimated_annual_usage_kwh
+0,Fixed 12M,Direct Debit,2663
+1,EV Smart,Credit/Debit Card,3878
+2,Variable,Direct Debit,3732
+3,EV Smart,Direct Debit,4266
+4,Variable,Direct Debit,2867
+5,Fixed 12M,Credit/Debit Card,3527
+6,Fixed 12M,Prepayment,2407
+7,Variable,Direct Debit,4061
+8,Fixed 24M,Direct Debit,3915
+9,Variable,Direct Debit,3896
+10,Fixed 12M,Direct Debit,3501
+11,Variable,Direct Debit,3831
+12,Variable,Direct Debit,4783
+13,Fixed 12M,Direct Debit,3271
+14,Fixed 12M,Direct Debit,3610
+15,Variable,Direct Debit,2631
+16,Fixed 12M,Credit/Debit Card,2805
+17,Fixed 24M,Direct Debit,3578
+18,Fixed 12M,Direct Debit,4383
+19,Fixed 12M,Credit/Debit Card,3294
+20,Fixed 24M,Direct Debit,3311
+21,Fixed 12M,Direct Debit,3174
+22,Fixed 12M,Direct Debit,3072
+23,Fixed 12M,Direct Debit,3735
+24,Fixed 24M,Direct Debit,2302
+25,Variable,Direct Debit,4524
+26,Fixed 12M,Prepayment,2967
+27,Fixed 24M,Direct Debit,4077
+28,Fixed 24M,Direct Debit,2484
+29,Fixed 12M,Direct Debit,4035
+30,EV Smart,Direct Debit,4037
+31,Fixed 12M,Direct Debit,3807
+32,Fixed 12M,Credit/Debit Card,2704
+33,Variable,Direct Debit,3699
+34,Variable,Direct Debit,2553
+35,Variable,Direct Debit,3297
+36,Fixed 12M,Direct Debit,4323
+37,Fixed 12M,Prepayment,4137
+38,Fixed 24M,Direct Debit,3512
+39,Fixed 12M,Direct Debit,2720
+40,Fixed 12M,Direct Debit,4016
+41,Fixed 24M,Prepayment,3515
+42,Fixed 12M,Direct Debit,1643
+43,EV Smart,Direct Debit,4126
+44,Fixed 12M,Credit/Debit Card,3480
+45,Fixed 24M,Credit/Debit Card,4461
+46,Fixed 12M,Direct Debit,2623
+47,Fixed 24M,Direct Debit,958
+48,Fixed 24M,Direct Debit,3723
+49,Fixed 12M,Direct Debit,3733
+50,Variable,Direct Debit,2147
+51,Variable,Direct Debit,2717
+52,Variable,Direct Debit,5704
+53,Variable,Direct Debit,3255
+54,Fixed 24M,Direct Debit,4084
+55,Variable,Prepayment,2979
+56,Fixed 12M,Direct Debit,1827
+57,Fixed 12M,Direct Debit,3363
+58,Fixed 12M,Direct Debit,3287
+59,Fixed 12M,Prepayment,3180
+60,Fixed 12M,Direct Debit,3408
+61,EV Smart,Direct Debit,3711
+62,Variable,Direct Debit,3379
+63,EV Smart,Direct Debit,2488
+64,EV Smart,Direct Debit,3888
+65,Fixed 24M,Direct Debit,1940
+66,Fixed 12M,Direct Debit,1859
+67,Variable,Prepayment,4091
+68,Fixed 12M,Direct Debit,3905
+69,EV Smart,Direct Debit,3454
+70,EV Smart,Credit/Debit Card,2383
+71,Fixed 12M,Direct Debit,2933
+72,Fixed 12M,Direct Debit,3289
+73,Variable,Direct Debit,2223
+74,Variable,Direct Debit,2908
+75,Variable,Credit/Debit Card,4021
+76,Variable,Prepayment,4641
+77,Fixed 12M,Direct Debit,3164
+78,Fixed 12M,Direct Debit,4105
+79,Fixed 12M,Prepayment,1968
+80,Variable,Credit/Debit Card,4027
+81,Fixed 24M,Credit/Debit Card,2856
+82,Fixed 12M,Direct Debit,3745
+83,Fixed 12M,Direct Debit,3301
+84,EV Smart,Credit/Debit Card,4556
+85,Fixed 12M,Direct Debit,2800
+86,Variable,Direct Debit,4002
+87,Fixed 24M,Direct Debit,3276
+88,Variable,Direct Debit,3373
+89,Fixed 24M,Direct Debit,3352
+90,Fixed 12M,Direct Debit,2823
+91,Variable,Prepayment,3488
+92,Variable,Direct Debit,3449
+93,Fixed 24M,Credit/Debit Card,3692
+94,Variable,Direct Debit,3567
+95,Fixed 24M,Direct Debit,4138
+96,Fixed 24M,Prepayment,4238
+97,Fixed 12M,Direct Debit,2659
+98,Fixed 12M,Direct Debit,4195
+99,Fixed 12M,Direct Debit,2550
+100,Fixed 12M,Direct Debit,3970
+101,Fixed 24M,Credit/Debit Card,3995
+102,EV Smart,Prepayment,1970
+103,EV Smart,Direct Debit,3574
+104,Variable,Direct Debit,3125
+105,Fixed 12M,Direct Debit,2892
+106,Fixed 12M,Credit/Debit Card,4580
+107,Variable,Direct Debit,2977
+108,Fixed 12M,Direct Debit,2854
+109,Fixed 12M,Direct Debit,3560
+110,Fixed 12M,Direct Debit,4048
+111,Fixed 12M,Direct Debit,3386
+112,Variable,Credit/Debit Card,4433
+113,EV Smart,Direct Debit,3924
+114,Fixed 24M,Direct Debit,1757
+115,Variable,Credit/Debit Card,3076
+116,Variable,Credit/Debit Card,3050
+117,Fixed 12M,Direct Debit,3883
+118,EV Smart,Direct Debit,1400
+119,Fixed 24M,Direct Debit,5539
+120,EV Smart,Direct Debit,3924
+121,Variable,Direct Debit,3619
+122,Fixed 12M,Direct Debit,4445
+123,Fixed 24M,Direct Debit,5374
+124,Fixed 12M,Credit/Debit Card,4196
+125,Fixed 12M,Direct Debit,4259
+126,Variable,Direct Debit,3604
+127,EV Smart,Direct Debit,3386
+128,Fixed 12M,Prepayment,3119
+129,Fixed 24M,Credit/Debit Card,2839
+130,EV Smart,Credit/Debit Card,2950
+131,Fixed 12M,Credit/Debit Card,2419
+132,Fixed 12M,Prepayment,3439
+133,EV Smart,Direct Debit,2152
+134,Variable,Direct Debit,3652
+135,EV Smart,Direct Debit,3470
+136,Fixed 24M,Credit/Debit Card,3617
+137,Variable,Credit/Debit Card,3082
+138,EV Smart,Direct Debit,5961
+139,Variable,Direct Debit,4588
+140,EV Smart,Direct Debit,2504
+141,Fixed 12M,Prepayment,3686
+142,EV Smart,Direct Debit,3013
+143,Fixed 12M,Direct Debit,2688
+144,Fixed 12M,Direct Debit,2427
+145,Fixed 12M,Direct Debit,3845
+146,Fixed 24M,Credit/Debit Card,2954
+147,EV Smart,Direct Debit,4274
+148,Fixed 12M,Credit/Debit Card,4295
+149,Fixed 12M,Direct Debit,4599
+150,Variable,Direct Debit,2818
+151,Fixed 12M,Direct Debit,3880
+152,Fixed 12M,Credit/Debit Card,4005
+153,EV Smart,Direct Debit,3120
+154,EV Smart,Direct Debit,2882
+155,EV Smart,Direct Debit,4787
+156,Fixed 24M,Prepayment,3681
+157,Variable,Direct Debit,4008
+158,Fixed 12M,Credit/Debit Card,2842
+159,Variable,Direct Debit,2524
+160,Fixed 12M,Direct Debit,3044
+161,Fixed 24M,Direct Debit,3400
+162,Fixed 24M,Direct Debit,2648
+163,Fixed 24M,Direct Debit,3492
+164,Fixed 12M,Direct Debit,2149
+165,Variable,Direct Debit,2603
+166,Fixed 12M,Prepayment,4036
+167,Fixed 12M,Direct Debit,3983
+168,Fixed 12M,Credit/Debit Card,3186
+169,Fixed 24M,Direct Debit,2685
+170,Fixed 24M,Direct Debit,2678
+171,Fixed 12M,Direct Debit,3201
+172,Fixed 24M,Direct Debit,4015
+173,Fixed 12M,Direct Debit,4242
+174,EV Smart,Direct Debit,3102
+175,Fixed 12M,Direct Debit,2577
+176,Fixed 24M,Direct Debit,3714
+177,EV Smart,Credit/Debit Card,2841
+178,Variable,Credit/Debit Card,3085
+179,Fixed 12M,Direct Debit,4560
+180,Fixed 12M,Direct Debit,4161
+181,Fixed 24M,Direct Debit,3626
+182,Variable,Direct Debit,2482
+183,Variable,Direct Debit,3669
+184,Fixed 12M,Direct Debit,4350
+185,Fixed 24M,Direct Debit,3199
+186,Variable,Direct Debit,4580
+187,Fixed 24M,Direct Debit,4534
+188,Fixed 24M,Credit/Debit Card,4830
+189,Fixed 12M,Credit/Debit Card,3744
+190,Fixed 12M,Direct Debit,3969
+191,Variable,Prepayment,4631
+192,EV Smart,Prepayment,3857
+193,EV Smart,Direct Debit,3099
+194,Fixed 12M,Direct Debit,3141
+195,Fixed 12M,Direct Debit,3690
+196,Variable,Prepayment,2467
+197,Variable,Credit/Debit Card,3385
+198,Variable,Direct Debit,4377
+199,Variable,Direct Debit,1746
+200,Fixed 24M,Direct Debit,4727
+201,Fixed 12M,Direct Debit,4397
+202,Fixed 12M,Direct Debit,3132
+203,EV Smart,Credit/Debit Card,3934
+204,Fixed 24M,Direct Debit,3502
+205,Fixed 12M,Credit/Debit Card,4483
+206,Fixed 24M,Credit/Debit Card,4286
+207,EV Smart,Credit/Debit Card,2379
+208,Fixed 12M,Direct Debit,3969
+209,Fixed 12M,Direct Debit,3335
+210,Fixed 24M,Direct Debit,3566
+211,Fixed 24M,Direct Debit,2917
+212,Fixed 24M,Direct Debit,4898
+213,EV Smart,Direct Debit,4332
+214,EV Smart,Direct Debit,2908
+215,Fixed 12M,Direct Debit,2432
+216,Fixed 12M,Direct Debit,3191
+217,Variable,Direct Debit,3847
+218,Fixed 24M,Credit/Debit Card,3692
+219,Variable,Credit/Debit Card,4502
+220,EV Smart,Direct Debit,4131
+221,Fixed 24M,Direct Debit,4275
+222,Fixed 12M,Direct Debit,3761
+223,Fixed 12M,Direct Debit,2388
+224,Fixed 12M,Direct Debit,3343
+225,Fixed 12M,Credit/Debit Card,4348
+226,EV Smart,Direct Debit,3458
+227,Fixed 12M,Direct Debit,3902
+228,Variable,Direct Debit,3245
+229,Fixed 24M,Direct Debit,2676
+230,Variable,Direct Debit,3401
+231,Fixed 24M,Direct Debit,3747
+232,Fixed 24M,Direct Debit,2975
+233,EV Smart,Direct Debit,3311
+234,Fixed 12M,Direct Debit,2748
+235,EV Smart,Direct Debit,4395
+236,Fixed 12M,Direct Debit,3264
+237,Fixed 12M,Prepayment,4662
+238,Fixed 24M,Direct Debit,4722
+239,Fixed 12M,Direct Debit,3435
+240,Variable,Direct Debit,2693
+241,Variable,Direct Debit,1831
+242,Variable,Direct Debit,2322
+243,Fixed 12M,Direct Debit,2400
+244,Fixed 12M,Credit/Debit Card,4602
+245,Variable,Direct Debit,3592
+246,EV Smart,Direct Debit,3811
+247,Variable,Direct Debit,1723
+248,EV Smart,Credit/Debit Card,2541
+249,Variable,Direct Debit,4209
+250,EV Smart,Direct Debit,3729
+251,EV Smart,Direct Debit,3382
+252,Variable,Direct Debit,3951
+253,EV Smart,Direct Debit,4808
+254,Fixed 12M,Direct Debit,3323
+255,Fixed 24M,Direct Debit,3555
+256,Variable,Direct Debit,3654
+257,EV Smart,Direct Debit,5413
+258,Fixed 24M,Direct Debit,1820
+259,Fixed 12M,Credit/Debit Card,4046
+260,Fixed 24M,Direct Debit,3408
+261,EV Smart,Direct Debit,3953
+262,Fixed 24M,Direct Debit,2974
+263,Fixed 24M,Direct Debit,3460
+264,Variable,Credit/Debit Card,4069
+265,Variable,Direct Debit,5990
+266,EV Smart,Direct Debit,4146
+267,EV Smart,Direct Debit,2821
+268,Fixed 12M,Direct Debit,3160
+269,Fixed 12M,Direct Debit,3137
+270,Variable,Direct Debit,2063
+271,EV Smart,Direct Debit,3235
+272,Variable,Credit/Debit Card,4086
+273,Variable,Direct Debit,2480
+274,Fixed 24M,Credit/Debit Card,4338
+275,Fixed 24M,Credit/Debit Card,3890
+276,Variable,Credit/Debit Card,2912
+277,EV Smart,Direct Debit,3386
+278,Variable,Direct Debit,4778
+279,Variable,Credit/Debit Card,4086
+280,Variable,Direct Debit,3507
+281,EV Smart,Direct Debit,3309
+282,Fixed 12M,Credit/Debit Card,3561
+283,Fixed 12M,Credit/Debit Card,3090
+284,Fixed 24M,Direct Debit,1816
+285,Fixed 12M,Direct Debit,5133
+286,Fixed 24M,Direct Debit,3624
+287,Fixed 24M,Credit/Debit Card,3818
+288,EV Smart,Prepayment,3453
+289,EV Smart,Direct Debit,2911
+290,Fixed 12M,Direct Debit,3351
+291,Fixed 12M,Credit/Debit Card,2220
+292,EV Smart,Direct Debit,5321
+293,EV Smart,Direct Debit,2512
+294,Fixed 12M,Prepayment,2674
+295,Fixed 24M,Direct Debit,3147
+296,Variable,Direct Debit,4530
+297,Fixed 12M,Direct Debit,3511
+298,Fixed 24M,Direct Debit,2511
+299,Fixed 12M,Credit/Debit Card,4503
+300,Fixed 12M,Direct Debit,4084
+301,Fixed 24M,Prepayment,3930
+302,EV Smart,Direct Debit,4072
+303,EV Smart,Direct Debit,5415
+304,Variable,Direct Debit,5248
+305,EV Smart,Direct Debit,2950
+306,Fixed 24M,Direct Debit,4799
+307,Fixed 12M,Direct Debit,3806
+308,Variable,Direct Debit,3899
+309,Fixed 12M,Direct Debit,2146
+310,EV Smart,Credit/Debit Card,3363
+311,Fixed 12M,Direct Debit,2849
+312,Fixed 12M,Credit/Debit Card,4162
+313,Variable,Direct Debit,4356
+314,EV Smart,Direct Debit,1840
+315,EV Smart,Direct Debit,3482
+316,Fixed 12M,Direct Debit,4397
+317,Fixed 12M,Direct Debit,3350
+318,Fixed 12M,Credit/Debit Card,4083
+319,EV Smart,Credit/Debit Card,3780
+320,Fixed 24M,Direct Debit,3773
+321,EV Smart,Direct Debit,3282
+322,Fixed 24M,Credit/Debit Card,2526
+323,EV Smart,Direct Debit,2602
+324,EV Smart,Credit/Debit Card,4067
+325,Variable,Credit/Debit Card,3515
+326,EV Smart,Credit/Debit Card,3389
+327,Fixed 24M,Direct Debit,3160
+328,Fixed 12M,Direct Debit,3255
+329,Fixed 12M,Direct Debit,4337
+330,EV Smart,Direct Debit,3231
+331,Variable,Credit/Debit Card,2427
+332,Fixed 12M,Direct Debit,4094
+333,Fixed 12M,Direct Debit,3336
+334,Fixed 12M,Credit/Debit Card,3525
+335,Fixed 12M,Credit/Debit Card,4786
+336,Variable,Prepayment,3483
+337,EV Smart,Credit/Debit Card,3731
+338,Fixed 24M,Direct Debit,2556
+339,Fixed 12M,Direct Debit,3324
+340,Fixed 24M,Credit/Debit Card,3987
+341,Fixed 24M,Direct Debit,2255
+342,Fixed 12M,Direct Debit,3660
+343,Fixed 12M,Direct Debit,3580
+344,Fixed 12M,Direct Debit,3533
+345,Fixed 24M,Credit/Debit Card,4329
+346,EV Smart,Direct Debit,3767
+347,Fixed 12M,Direct Debit,4682
+348,Fixed 12M,Direct Debit,2705
+349,Fixed 24M,Direct Debit,3608
+350,Fixed 24M,Direct Debit,3567
+351,Variable,Direct Debit,2644
+352,Fixed 24M,Prepayment,4265
+353,Variable,Direct Debit,5359
+354,Fixed 12M,Direct Debit,3486
+355,EV Smart,Direct Debit,3904
+356,Fixed 12M,Direct Debit,3567
+357,EV Smart,Direct Debit,2929
+358,Variable,Credit/Debit Card,2043
+359,EV Smart,Direct Debit,2935
+360,Fixed 12M,Credit/Debit Card,2386
+361,EV Smart,Direct Debit,4863
+362,Fixed 24M,Direct Debit,3407
+363,Fixed 24M,Direct Debit,3223
+364,Variable,Prepayment,4211
+365,Fixed 12M,Direct Debit,2602
+366,Variable,Direct Debit,2886
+367,Variable,Direct Debit,3554
+368,Variable,Direct Debit,4323
+369,Fixed 12M,Direct Debit,3901
+370,Fixed 24M,Direct Debit,3698
+371,Fixed 12M,Direct Debit,3562
+372,Fixed 12M,Direct Debit,3820
+373,Fixed 24M,Direct Debit,3661
+374,Fixed 12M,Credit/Debit Card,2676
+375,Fixed 12M,Credit/Debit Card,3536
+376,Variable,Credit/Debit Card,2641
+377,Fixed 12M,Direct Debit,3564
+378,EV Smart,Direct Debit,3115
+379,EV Smart,Direct Debit,5531
+380,Fixed 12M,Direct Debit,3468
+381,EV Smart,Direct Debit,2376
+382,EV Smart,Direct Debit,3392
+383,Variable,Direct Debit,3915
+384,Variable,Direct Debit,4838
+385,EV Smart,Credit/Debit Card,3028
+386,Fixed 12M,Direct Debit,2234
+387,Fixed 12M,Direct Debit,4153
+388,Variable,Direct Debit,2395
+389,EV Smart,Direct Debit,3151
+390,EV Smart,Direct Debit,3293
+391,Fixed 12M,Credit/Debit Card,3444
+392,Fixed 12M,Credit/Debit Card,4051
+393,Variable,Direct Debit,2953
+394,Fixed 12M,Prepayment,3281
+395,Variable,Prepayment,3488
+396,Variable,Credit/Debit Card,3619
+397,Fixed 12M,Credit/Debit Card,3578
+398,Variable,Direct Debit,3848
+399,EV Smart,Direct Debit,4175
+400,Fixed 12M,Direct Debit,3814
+401,Variable,Direct Debit,3862
+402,Fixed 24M,Prepayment,2234
+403,EV Smart,Direct Debit,3540
+404,Fixed 12M,Credit/Debit Card,3883
+405,Variable,Credit/Debit Card,4083
+406,Fixed 12M,Credit/Debit Card,2946
+407,Fixed 12M,Prepayment,2972
+408,Variable,Direct Debit,3040
+409,Fixed 12M,Direct Debit,3929
+410,Fixed 12M,Direct Debit,4327
+411,Variable,Direct Debit,3174
+412,Variable,Direct Debit,4226
+413,Fixed 24M,Direct Debit,3598
+414,EV Smart,Credit/Debit Card,3400
+415,Fixed 12M,Direct Debit,3330
+416,Fixed 12M,Direct Debit,4097
+417,Fixed 12M,Direct Debit,3760
+418,Fixed 24M,Direct Debit,5320
+419,EV Smart,Direct Debit,2818
+420,Variable,Credit/Debit Card,3914
+421,Variable,Direct Debit,3076
+422,Fixed 12M,Credit/Debit Card,2804
+423,EV Smart,Direct Debit,3491
+424,Fixed 12M,Credit/Debit Card,3609
+425,Fixed 24M,Direct Debit,5834
+426,Fixed 12M,Direct Debit,3352
+427,Variable,Direct Debit,2595
+428,Fixed 12M,Credit/Debit Card,3718
+429,Fixed 12M,Direct Debit,1840
+430,Fixed 12M,Direct Debit,3426
+431,Variable,Prepayment,3512
+432,Fixed 24M,Credit/Debit Card,4135
+433,Fixed 12M,Direct Debit,4278
+434,Fixed 12M,Credit/Debit Card,3097
+435,Variable,Direct Debit,3379
+436,Fixed 12M,Direct Debit,2887
+437,Variable,Direct Debit,2597
+438,Variable,Prepayment,3747
+439,Fixed 12M,Prepayment,2481
+440,Fixed 12M,Direct Debit,3168
+441,EV Smart,Direct Debit,2703
+442,Fixed 12M,Direct Debit,3939
+443,Fixed 12M,Prepayment,4941
+444,EV Smart,Prepayment,2458
+445,Variable,Direct Debit,2017
+446,EV Smart,Credit/Debit Card,3400
+447,EV Smart,Credit/Debit Card,3512
+448,Fixed 12M,Direct Debit,3674
+449,Fixed 12M,Direct Debit,3142
+450,Variable,Direct Debit,3339
+451,Fixed 24M,Direct Debit,3794
+452,Fixed 12M,Direct Debit,4332
+453,Variable,Direct Debit,1935
+454,Fixed 12M,Prepayment,3204
+455,EV Smart,Direct Debit,3671
+456,Fixed 12M,Direct Debit,2765
+457,Fixed 24M,Direct Debit,4884
+458,Fixed 12M,Direct Debit,2991
+459,Fixed 12M,Direct Debit,3466
+460,Fixed 12M,Direct Debit,3944
+461,Fixed 24M,Direct Debit,3026
+462,Variable,Direct Debit,2022
+463,Fixed 24M,Direct Debit,3157
+464,Variable,Direct Debit,4323
+465,EV Smart,Credit/Debit Card,3230
+466,Fixed 12M,Direct Debit,2822
+467,Variable,Direct Debit,4240
+468,Fixed 12M,Credit/Debit Card,3235
+469,Variable,Direct Debit,3091
+470,Fixed 12M,Direct Debit,3619
+471,Variable,Credit/Debit Card,4116
+472,Fixed 12M,Direct Debit,5405
+473,EV Smart,Direct Debit,4161
+474,EV Smart,Credit/Debit Card,4427
+475,EV Smart,Credit/Debit Card,3095
+476,Fixed 12M,Prepayment,2679
+477,Fixed 24M,Direct Debit,3549
+478,EV Smart,Direct Debit,3585
+479,EV Smart,Direct Debit,2637
+480,Fixed 24M,Direct Debit,3359
+481,Fixed 24M,Direct Debit,3819
+482,Fixed 24M,Direct Debit,3788
+483,Fixed 24M,Prepayment,3903
+484,Fixed 24M,Direct Debit,3732
+485,Variable,Direct Debit,3094
+486,Fixed 12M,Direct Debit,3088
+487,Fixed 12M,Direct Debit,2540
+488,EV Smart,Direct Debit,4927
+489,Variable,Direct Debit,3510
+490,Fixed 24M,Direct Debit,3320
+491,Fixed 24M,Direct Debit,2756
+492,Fixed 12M,Credit/Debit Card,5848
+493,Fixed 12M,Credit/Debit Card,2641
+494,Fixed 24M,Direct Debit,3156
+495,Fixed 12M,Direct Debit,3832
+496,Fixed 24M,Credit/Debit Card,3980
+497,Fixed 12M,Credit/Debit Card,4266
+498,Variable,Direct Debit,4946
+499,EV Smart,Credit/Debit Card,3904
+500,Fixed 24M,Direct Debit,2655
+501,EV Smart,Credit/Debit Card,3294
+502,EV Smart,Prepayment,3746
+503,Variable,Direct Debit,5154
+504,Fixed 24M,Credit/Debit Card,2381
+505,Variable,Direct Debit,4462
+506,Variable,Prepayment,3643
+507,Variable,Direct Debit,4170
+508,EV Smart,Credit/Debit Card,3418
+509,Variable,Direct Debit,2826
+510,Fixed 24M,Direct Debit,4100
+511,Fixed 12M,Direct Debit,4023
+512,Variable,Prepayment,4277
+513,Variable,Credit/Debit Card,3489
+514,Fixed 12M,Credit/Debit Card,3020
+515,Fixed 12M,Prepayment,2252
+516,Fixed 12M,Direct Debit,4155
+517,EV Smart,Direct Debit,3839
+518,EV Smart,Direct Debit,2727
+519,Fixed 12M,Direct Debit,3069
+520,Fixed 24M,Direct Debit,3126
+521,Fixed 12M,Direct Debit,2313
+522,Variable,Direct Debit,2845
+523,Variable,Direct Debit,2592
+524,EV Smart,Direct Debit,3170
+525,EV Smart,Direct Debit,2909
+526,Fixed 12M,Prepayment,2198
+527,Fixed 12M,Credit/Debit Card,5118
+528,Fixed 12M,Prepayment,4502
+529,Variable,Direct Debit,2876
+530,Variable,Direct Debit,3717
+531,EV Smart,Credit/Debit Card,3833
+532,EV Smart,Direct Debit,4452
+533,Fixed 24M,Direct Debit,2845
+534,Variable,Direct Debit,4373
+535,EV Smart,Direct Debit,3061
+536,EV Smart,Direct Debit,2431
+537,Fixed 12M,Direct Debit,4079
+538,Fixed 24M,Direct Debit,4532
+539,Fixed 12M,Direct Debit,5570
+540,Variable,Direct Debit,2540
+541,Fixed 24M,Credit/Debit Card,4059
+542,EV Smart,Direct Debit,3172
+543,Fixed 24M,Direct Debit,4126
+544,Fixed 24M,Credit/Debit Card,2323
+545,Fixed 12M,Direct Debit,2489
+546,Fixed 12M,Direct Debit,2879
+547,Fixed 24M,Direct Debit,3563
+548,Fixed 24M,Direct Debit,2987
+549,Variable,Direct Debit,4027
+550,Fixed 24M,Credit/Debit Card,4321
+551,Variable,Direct Debit,3979
+552,Fixed 24M,Direct Debit,4795
+553,Fixed 24M,Direct Debit,3832
+554,Variable,Direct Debit,2526
+555,Fixed 12M,Direct Debit,4590
+556,Fixed 12M,Direct Debit,3015
+557,Fixed 12M,Direct Debit,4228
+558,Variable,Direct Debit,4758
+559,EV Smart,Direct Debit,3865
+560,Variable,Direct Debit,2303
+561,Fixed 12M,Credit/Debit Card,2765
+562,Fixed 12M,Direct Debit,4558
+563,Fixed 12M,Direct Debit,3364
+564,EV Smart,Direct Debit,3563
+565,Fixed 24M,Credit/Debit Card,4107
+566,Fixed 12M,Direct Debit,4057
+567,EV Smart,Direct Debit,3723
+568,Variable,Credit/Debit Card,3333
+569,Fixed 12M,Credit/Debit Card,3249
+570,Fixed 24M,Direct Debit,4186
+571,Variable,Direct Debit,3942
+572,Fixed 12M,Credit/Debit Card,3294
+573,Fixed 24M,Prepayment,4365
+574,Variable,Credit/Debit Card,3396
+575,Variable,Direct Debit,2818
+576,Fixed 12M,Direct Debit,2892
+577,Variable,Direct Debit,2717
+578,Fixed 24M,Credit/Debit Card,3282
+579,EV Smart,Direct Debit,4486
+580,EV Smart,Direct Debit,2855
+581,EV Smart,Credit/Debit Card,3650
+582,Fixed 24M,Direct Debit,2974
+583,Fixed 12M,Credit/Debit Card,3291
+584,Fixed 24M,Direct Debit,2291
+585,EV Smart,Direct Debit,3323
+586,Fixed 12M,Direct Debit,3345
+587,Fixed 12M,Credit/Debit Card,3932
+588,Fixed 24M,Direct Debit,3678
+589,Fixed 12M,Direct Debit,2541
+590,Fixed 12M,Prepayment,4367
+591,Fixed 24M,Direct Debit,3668
+592,Fixed 12M,Direct Debit,3658
+593,Fixed 12M,Direct Debit,3492
+594,Variable,Direct Debit,3085
+595,Fixed 24M,Direct Debit,3674
+596,Fixed 24M,Direct Debit,3880
+597,Variable,Direct Debit,2102
+598,Fixed 12M,Direct Debit,3068
+599,Fixed 12M,Direct Debit,3296
+600,Variable,Direct Debit,3704
+601,Fixed 12M,Direct Debit,4454
+602,Fixed 12M,Direct Debit,2882
+603,Fixed 12M,Direct Debit,3101
+604,Fixed 12M,Direct Debit,3089
+605,Fixed 24M,Direct Debit,2858
+606,Fixed 12M,Credit/Debit Card,3222
+607,Fixed 12M,Direct Debit,4116
+608,EV Smart,Prepayment,2656
+609,Fixed 24M,Prepayment,3842
+610,Fixed 12M,Direct Debit,2138
+611,EV Smart,Direct Debit,3050
+612,EV Smart,Direct Debit,3236
+613,Fixed 12M,Credit/Debit Card,4839
+614,EV Smart,Direct Debit,3280
+615,EV Smart,Direct Debit,1739
+616,Fixed 12M,Direct Debit,1900
+617,EV Smart,Credit/Debit Card,3527
+618,Variable,Credit/Debit Card,3991
+619,Variable,Direct Debit,3800
+620,Fixed 12M,Direct Debit,3634
+621,Fixed 12M,Direct Debit,4429
+622,Fixed 12M,Direct Debit,3068
+623,Fixed 24M,Credit/Debit Card,4215
+624,EV Smart,Direct Debit,2194
+625,Fixed 12M,Direct Debit,2776
+626,Fixed 24M,Direct Debit,2054
+627,EV Smart,Credit/Debit Card,3280
+628,Fixed 12M,Credit/Debit Card,3462
+629,Fixed 12M,Direct Debit,3591
+630,Variable,Credit/Debit Card,3549
+631,Variable,Direct Debit,2757
+632,Fixed 24M,Direct Debit,3347
+633,Fixed 24M,Direct Debit,2302
+634,Fixed 12M,Direct Debit,4590
+635,EV Smart,Direct Debit,3257
+636,Fixed 24M,Prepayment,3108
+637,Fixed 12M,Direct Debit,4771
+638,Fixed 12M,Direct Debit,2506
+639,Fixed 12M,Direct Debit,2599
+640,Fixed 12M,Direct Debit,2623
+641,Fixed 12M,Prepayment,3445
+642,Fixed 12M,Direct Debit,3845
+643,Fixed 12M,Direct Debit,4091
+644,Fixed 12M,Credit/Debit Card,5557
+645,EV Smart,Direct Debit,1700
+646,Fixed 24M,Direct Debit,3986
+647,Fixed 24M,Direct Debit,3054
+648,Variable,Direct Debit,3030
+649,Fixed 24M,Prepayment,3004
+650,Fixed 12M,Credit/Debit Card,2772
+651,Fixed 24M,Direct Debit,4847
+652,Fixed 24M,Credit/Debit Card,4173
+653,Variable,Direct Debit,3518
+654,Fixed 12M,Direct Debit,4580
+655,Fixed 24M,Direct Debit,2289
+656,EV Smart,Direct Debit,2435
+657,Fixed 12M,Direct Debit,1757
+658,Fixed 24M,Direct Debit,2940
+659,Fixed 24M,Prepayment,3629
+660,Fixed 12M,Direct Debit,3582
+661,EV Smart,Direct Debit,3619
+662,Fixed 24M,Direct Debit,2371
+663,Fixed 12M,Direct Debit,4142
+664,Fixed 12M,Direct Debit,3691
+665,Fixed 12M,Direct Debit,4086
+666,Fixed 12M,Credit/Debit Card,1985
+667,Fixed 12M,Direct Debit,3749
+668,Variable,Direct Debit,2549
+669,Fixed 12M,Direct Debit,3182
+670,Fixed 12M,Direct Debit,3927
+671,Variable,Direct Debit,3572
+672,Fixed 12M,Credit/Debit Card,2818
+673,Fixed 24M,Direct Debit,3505
+674,Fixed 12M,Direct Debit,2274
+675,EV Smart,Direct Debit,4420
+676,Fixed 12M,Direct Debit,3335
+677,Fixed 12M,Direct Debit,4394
+678,Variable,Credit/Debit Card,3078
+679,Variable,Direct Debit,3081
+680,Variable,Credit/Debit Card,2888
+681,Fixed 12M,Direct Debit,4200
+682,Variable,Credit/Debit Card,2932
+683,Fixed 24M,Direct Debit,4015
+684,Variable,Direct Debit,3194
+685,Fixed 24M,Direct Debit,1919
+686,Fixed 24M,Prepayment,3043
+687,Fixed 12M,Direct Debit,2556
+688,Variable,Direct Debit,3527
+689,Fixed 12M,Direct Debit,2547
+690,Fixed 12M,Credit/Debit Card,4240
+691,Fixed 12M,Direct Debit,3427
+692,Fixed 24M,Credit/Debit Card,3357
+693,Fixed 12M,Direct Debit,4024
+694,Fixed 12M,Direct Debit,4271
+695,Fixed 24M,Direct Debit,3483
+696,Fixed 12M,Prepayment,2883
+697,Fixed 24M,Direct Debit,2080
+698,Fixed 12M,Prepayment,2951
+699,Fixed 24M,Direct Debit,3006
+700,Fixed 24M,Direct Debit,3585
+701,Fixed 12M,Direct Debit,3223
+702,EV Smart,Direct Debit,4050
+703,Fixed 12M,Credit/Debit Card,3009
+704,Fixed 12M,Prepayment,3454
+705,EV Smart,Credit/Debit Card,4447
+706,Fixed 12M,Credit/Debit Card,3773
+707,Variable,Direct Debit,3451
+708,Fixed 12M,Direct Debit,3018
+709,Fixed 24M,Prepayment,2993
+710,EV Smart,Direct Debit,2819
+711,Fixed 24M,Credit/Debit Card,3067
+712,EV Smart,Credit/Debit Card,4104
+713,Fixed 12M,Direct Debit,3322
+714,Fixed 12M,Prepayment,2420
+715,Variable,Direct Debit,4914
+716,Variable,Direct Debit,3755
+717,Variable,Direct Debit,2374
+718,Fixed 12M,Direct Debit,3146
+719,Variable,Direct Debit,3588
+720,Variable,Direct Debit,4863
+721,Fixed 12M,Credit/Debit Card,2613
+722,Fixed 12M,Prepayment,4280
+723,Variable,Direct Debit,4619
+724,Fixed 24M,Direct Debit,2997
+725,Variable,Prepayment,3277
+726,Fixed 12M,Direct Debit,2670
+727,Variable,Direct Debit,3337
+728,Fixed 12M,Direct Debit,3470
+729,Fixed 12M,Direct Debit,4027
+730,Fixed 12M,Direct Debit,4372
+731,Variable,Prepayment,2901
+732,Fixed 24M,Direct Debit,1926
+733,Fixed 24M,Direct Debit,3483
+734,EV Smart,Direct Debit,3734
+735,Variable,Direct Debit,3699
+736,Fixed 12M,Direct Debit,3238
+737,Variable,Credit/Debit Card,3599
+738,Fixed 12M,Credit/Debit Card,4712
+739,Fixed 12M,Direct Debit,3805
+740,Fixed 24M,Prepayment,3201
+741,Fixed 12M,Credit/Debit Card,3099
+742,Variable,Credit/Debit Card,3364
+743,Fixed 24M,Direct Debit,4809
+744,EV Smart,Direct Debit,3353
+745,Variable,Direct Debit,3484
+746,EV Smart,Direct Debit,3114
+747,EV Smart,Direct Debit,4379
+748,Variable,Direct Debit,5067
+749,Fixed 24M,Credit/Debit Card,3860
+750,Fixed 12M,Credit/Debit Card,3566
+751,Variable,Prepayment,3529
+752,Fixed 24M,Direct Debit,1592
+753,EV Smart,Direct Debit,4096
+754,Fixed 12M,Direct Debit,3607
+755,Variable,Direct Debit,3842
+756,EV Smart,Direct Debit,2930
+757,Fixed 24M,Direct Debit,3192
+758,Variable,Direct Debit,3171
+759,Variable,Credit/Debit Card,4317
+760,Fixed 12M,Direct Debit,3196
+761,Fixed 12M,Credit/Debit Card,5166
+762,EV Smart,Direct Debit,3844
+763,Variable,Direct Debit,2479
+764,Fixed 12M,Direct Debit,3397
+765,EV Smart,Direct Debit,2978
+766,Variable,Direct Debit,1744
+767,Variable,Direct Debit,4779
+768,Fixed 12M,Direct Debit,4062
+769,Variable,Direct Debit,3926
+770,Fixed 12M,Direct Debit,3632
+771,Variable,Prepayment,2394
+772,Fixed 24M,Direct Debit,3113
+773,Fixed 12M,Credit/Debit Card,4173
+774,Variable,Direct Debit,2659
+775,Fixed 12M,Prepayment,1474
+776,EV Smart,Credit/Debit Card,3318
+777,EV Smart,Direct Debit,3386
+778,Variable,Direct Debit,3608
+779,Fixed 24M,Credit/Debit Card,4082
+780,Fixed 24M,Direct Debit,4010
+781,Fixed 24M,Direct Debit,3707
+782,EV Smart,Direct Debit,4456
+783,EV Smart,Credit/Debit Card,2284
+784,Fixed 12M,Credit/Debit Card,3903
+785,EV Smart,Direct Debit,4001
+786,Fixed 24M,Direct Debit,2508
+787,Fixed 12M,Direct Debit,2297
+788,Fixed 24M,Direct Debit,2903
+789,Variable,Prepayment,2970
+790,Fixed 12M,Direct Debit,4102
+791,Fixed 24M,Direct Debit,3008
+792,EV Smart,Direct Debit,2814
+793,Fixed 24M,Credit/Debit Card,3010
+794,Fixed 12M,Direct Debit,4394
+795,Variable,Direct Debit,3510
+796,Variable,Direct Debit,3356
+797,EV Smart,Direct Debit,3411
+798,Fixed 24M,Direct Debit,4533
+799,Variable,Direct Debit,2900
+800,EV Smart,Direct Debit,4552
+801,Fixed 12M,Prepayment,3668
+802,Fixed 24M,Credit/Debit Card,3371
+803,EV Smart,Prepayment,5500
+804,Fixed 12M,Direct Debit,2655
+805,Variable,Prepayment,3217
+806,Variable,Direct Debit,2514
+807,Variable,Direct Debit,4261
+808,Fixed 24M,Direct Debit,4851
+809,Fixed 12M,Direct Debit,4835
+810,EV Smart,Direct Debit,4479
+811,Variable,Direct Debit,3341
+812,Fixed 24M,Direct Debit,3207
+813,Variable,Direct Debit,2163
+814,Variable,Direct Debit,5128
+815,Fixed 24M,Direct Debit,3875
+816,Fixed 24M,Direct Debit,3106
+817,EV Smart,Credit/Debit Card,4562
+818,Fixed 12M,Credit/Debit Card,2721
+819,Fixed 12M,Direct Debit,3825
+820,EV Smart,Direct Debit,3361
+821,Fixed 12M,Direct Debit,4010
+822,Fixed 12M,Credit/Debit Card,3449
+823,Fixed 12M,Direct Debit,2339
+824,Fixed 24M,Direct Debit,3560
+825,EV Smart,Direct Debit,4339
+826,EV Smart,Direct Debit,3476
+827,Fixed 12M,Direct Debit,4120
+828,Variable,Credit/Debit Card,2663
+829,Fixed 24M,Direct Debit,3478
+830,Fixed 12M,Direct Debit,3000
+831,Fixed 24M,Credit/Debit Card,4097
+832,Fixed 12M,Credit/Debit Card,3525
+833,Fixed 12M,Direct Debit,4052
+834,Fixed 24M,Direct Debit,4370
+835,Fixed 12M,Direct Debit,4053
+836,Variable,Prepayment,3718
+837,EV Smart,Direct Debit,2701
+838,Fixed 24M,Prepayment,3497
+839,Fixed 24M,Direct Debit,3073
+840,Fixed 12M,Direct Debit,3224
+841,Fixed 24M,Direct Debit,3200
+842,Fixed 12M,Direct Debit,2716
+843,Variable,Direct Debit,1934
+844,Fixed 12M,Direct Debit,2965
+845,Fixed 12M,Direct Debit,3654
+846,Fixed 12M,Prepayment,2421
+847,EV Smart,Direct Debit,3512
+848,Fixed 24M,Credit/Debit Card,5020
+849,Fixed 24M,Direct Debit,4318
+850,Fixed 12M,Direct Debit,4814
+851,Variable,Direct Debit,3812
+852,Fixed 12M,Direct Debit,4434
+853,Variable,Prepayment,2920
+854,Fixed 12M,Direct Debit,2984
+855,Fixed 12M,Direct Debit,1308
+856,Fixed 12M,Direct Debit,4448
+857,Fixed 24M,Direct Debit,4732
+858,Fixed 24M,Direct Debit,3057
+859,Fixed 12M,Credit/Debit Card,3296
+860,Variable,Credit/Debit Card,2896
+861,Fixed 24M,Direct Debit,3806
+862,Fixed 24M,Direct Debit,4399
+863,EV Smart,Direct Debit,2105
+864,Fixed 12M,Direct Debit,3827
+865,Fixed 24M,Direct Debit,3278
+866,Fixed 12M,Direct Debit,3590
+867,Variable,Direct Debit,3867
+868,Variable,Direct Debit,3349
+869,Variable,Direct Debit,3417
+870,EV Smart,Direct Debit,3328
+871,Fixed 12M,Direct Debit,4276
+872,Fixed 24M,Direct Debit,3835
+873,Fixed 12M,Credit/Debit Card,3676
+874,Fixed 12M,Direct Debit,2483
+875,Variable,Direct Debit,3197
+876,Variable,Direct Debit,4218
+877,Fixed 24M,Credit/Debit Card,3530
+878,Fixed 12M,Direct Debit,4027
+879,Fixed 12M,Direct Debit,4913
+880,Fixed 12M,Direct Debit,4330
+881,Fixed 24M,Credit/Debit Card,3574
+882,Fixed 12M,Prepayment,3091
+883,Fixed 12M,Direct Debit,1457
+884,Variable,Credit/Debit Card,3365
+885,Fixed 12M,Prepayment,3239
+886,Fixed 24M,Prepayment,3812
+887,Fixed 12M,Direct Debit,3376
+888,Fixed 12M,Direct Debit,3243
+889,Fixed 12M,Direct Debit,2076
+890,Variable,Credit/Debit Card,2748
+891,Variable,Direct Debit,3881
+892,Variable,Direct Debit,4872
+893,Fixed 12M,Direct Debit,3421
+894,EV Smart,Credit/Debit Card,3762
+895,Fixed 12M,Credit/Debit Card,4261
+896,Fixed 12M,Direct Debit,2851
+897,EV Smart,Credit/Debit Card,3793
+898,Fixed 12M,Direct Debit,2907
+899,Fixed 12M,Credit/Debit Card,4191
+900,Fixed 12M,Direct Debit,3621
+901,Fixed 12M,Direct Debit,3738
+902,Fixed 12M,Prepayment,2873
+903,Fixed 24M,Direct Debit,4065
+904,Fixed 12M,Credit/Debit Card,5167
+905,EV Smart,Direct Debit,2693
+906,EV Smart,Direct Debit,3228
+907,Fixed 12M,Direct Debit,3685
+908,Fixed 12M,Direct Debit,4129
+909,EV Smart,Direct Debit,3052
+910,Fixed 24M,Direct Debit,1233
+911,Fixed 12M,Direct Debit,4587
+912,EV Smart,Direct Debit,4108
+913,Fixed 12M,Prepayment,2105
+914,EV Smart,Prepayment,3013
+915,Fixed 12M,Direct Debit,4754
+916,Fixed 12M,Credit/Debit Card,4658
+917,Variable,Direct Debit,4250
+918,Variable,Direct Debit,3359
+919,Fixed 12M,Credit/Debit Card,3566
+920,Variable,Prepayment,3395
+921,Fixed 24M,Direct Debit,4402
+922,Variable,Credit/Debit Card,2799
+923,Variable,Direct Debit,2855
+924,Fixed 12M,Prepayment,4308
+925,Fixed 12M,Direct Debit,3464
+926,EV Smart,Direct Debit,4602
+927,EV Smart,Direct Debit,2962
+928,Fixed 24M,Direct Debit,3456
+929,EV Smart,Direct Debit,2762
+930,Fixed 12M,Prepayment,3505
+931,Variable,Direct Debit,2317
+932,EV Smart,Direct Debit,3109
+933,Fixed 24M,Direct Debit,2350
+934,Fixed 12M,Direct Debit,4055
+935,Fixed 12M,Direct Debit,4073
+936,Fixed 12M,Direct Debit,2115
+937,Variable,Direct Debit,4567
+938,Fixed 12M,Direct Debit,5497
+939,Fixed 24M,Direct Debit,3536
+940,Fixed 12M,Credit/Debit Card,2987
+941,Fixed 24M,Credit/Debit Card,5759
+942,Fixed 24M,Direct Debit,2444
+943,EV Smart,Direct Debit,3516
+944,Fixed 12M,Direct Debit,3643
+945,Fixed 12M,Direct Debit,4576
+946,Fixed 12M,Direct Debit,3787
+947,Variable,Direct Debit,3101
+948,Variable,Direct Debit,2739
+949,Fixed 24M,Direct Debit,3226
+950,Fixed 24M,Direct Debit,2694
+951,Fixed 24M,Credit/Debit Card,3538
+952,Variable,Prepayment,3048
+953,Variable,Direct Debit,2304
+954,Fixed 12M,Direct Debit,4504
+955,Fixed 12M,Credit/Debit Card,3101
+956,Fixed 24M,Prepayment,2485
+957,Fixed 12M,Direct Debit,3365
+958,Fixed 12M,Direct Debit,3554
+959,Variable,Direct Debit,2102
+960,Fixed 12M,Direct Debit,3765
+961,Fixed 24M,Direct Debit,2662
+962,Fixed 12M,Direct Debit,4868
+963,Fixed 12M,Direct Debit,3919
+964,Fixed 12M,Direct Debit,3180
+965,EV Smart,Credit/Debit Card,2903
+966,Variable,Direct Debit,3416
+967,Fixed 12M,Direct Debit,3990
+968,Fixed 24M,Direct Debit,3479
+969,Fixed 24M,Direct Debit,3326
+970,Fixed 24M,Prepayment,3546
+971,EV Smart,Direct Debit,3016
+972,EV Smart,Direct Debit,3225
+973,EV Smart,Credit/Debit Card,1831
+974,Fixed 12M,Direct Debit,4278
+975,Fixed 12M,Prepayment,3739
+976,Fixed 24M,Direct Debit,2881
+977,Fixed 12M,Direct Debit,5018
+978,Fixed 24M,Direct Debit,3569
+979,Fixed 24M,Direct Debit,2671
+980,Fixed 12M,Credit/Debit Card,4185
+981,EV Smart,Credit/Debit Card,3818
+982,Fixed 12M,Direct Debit,3815
+983,Fixed 12M,Direct Debit,3159
+984,Variable,Credit/Debit Card,3860
+985,Fixed 24M,Prepayment,3290
+986,Fixed 24M,Direct Debit,3944
+987,Fixed 12M,Direct Debit,1976
+988,Fixed 12M,Direct Debit,3152
+989,EV Smart,Credit/Debit Card,4877
+990,Variable,Direct Debit,2886
+991,Fixed 24M,Direct Debit,3016
+992,Fixed 12M,Credit/Debit Card,3141
+993,EV Smart,Direct Debit,2528
+994,Fixed 12M,Direct Debit,1733
+995,Fixed 12M,Direct Debit,3315
+996,EV Smart,Direct Debit,3608
+997,Fixed 12M,Direct Debit,3457
+998,Variable,Direct Debit,3384
+999,Fixed 12M,Direct Debit,3534
+1000,Variable,Direct Debit,4318
+1001,Fixed 24M,Credit/Debit Card,3347
+1002,Variable,Credit/Debit Card,3040
+1003,Variable,Direct Debit,3275
+1004,Variable,Direct Debit,3963
+1005,Fixed 24M,Direct Debit,4629
+1006,Fixed 24M,Direct Debit,2997
+1007,Variable,Direct Debit,3579
+1008,Fixed 12M,Direct Debit,3770
+1009,Fixed 24M,Direct Debit,2705
+1010,Fixed 12M,Direct Debit,3516
+1011,EV Smart,Direct Debit,2327
+1012,Variable,Direct Debit,2084
+1013,Fixed 12M,Direct Debit,3793
+1014,EV Smart,Direct Debit,3192
+1015,Variable,Direct Debit,3661
+1016,Fixed 12M,Credit/Debit Card,3485
+1017,Fixed 24M,Credit/Debit Card,2718
+1018,Variable,Direct Debit,3463
+1019,Fixed 12M,Direct Debit,2513
+1020,EV Smart,Direct Debit,4612
+1021,Fixed 12M,Direct Debit,2415
+1022,Variable,Direct Debit,3343
+1023,Variable,Credit/Debit Card,2666
+1024,EV Smart,Direct Debit,3956
+1025,Fixed 24M,Credit/Debit Card,3234
+1026,EV Smart,Direct Debit,3085
+1027,Variable,Direct Debit,4182
+1028,Fixed 12M,Credit/Debit Card,3523
+1029,Variable,Direct Debit,3913
+1030,Fixed 12M,Direct Debit,2714
+1031,Fixed 24M,Direct Debit,2376
+1032,EV Smart,Direct Debit,3585
+1033,Fixed 12M,Prepayment,3244
+1034,Fixed 12M,Direct Debit,4001
+1035,EV Smart,Prepayment,3436
+1036,EV Smart,Prepayment,3664
+1037,Variable,Credit/Debit Card,2201
+1038,Fixed 12M,Direct Debit,5010
+1039,Fixed 12M,Direct Debit,3368
+1040,Fixed 24M,Credit/Debit Card,4058
+1041,Variable,Direct Debit,2831
+1042,Fixed 12M,Direct Debit,3746
+1043,Fixed 24M,Direct Debit,2457
+1044,EV Smart,Direct Debit,3861
+1045,Fixed 24M,Direct Debit,3215
+1046,EV Smart,Direct Debit,3523
+1047,Fixed 12M,Direct Debit,4058
+1048,Variable,Credit/Debit Card,2513
+1049,Fixed 12M,Direct Debit,2952
+1050,EV Smart,Prepayment,3865
+1051,Fixed 24M,Direct Debit,5178
+1052,Variable,Credit/Debit Card,3389
+1053,Variable,Direct Debit,3972
+1054,EV Smart,Credit/Debit Card,3414
+1055,Fixed 12M,Direct Debit,5053
+1056,Variable,Credit/Debit Card,2102
+1057,Fixed 12M,Direct Debit,3575
+1058,EV Smart,Credit/Debit Card,2199
+1059,Fixed 24M,Prepayment,1494
+1060,Variable,Direct Debit,3737
+1061,EV Smart,Direct Debit,3611
+1062,Variable,Credit/Debit Card,3272
+1063,Fixed 12M,Direct Debit,3415
+1064,EV Smart,Credit/Debit Card,5978
+1065,Variable,Direct Debit,3293
+1066,Fixed 12M,Direct Debit,3908
+1067,Fixed 24M,Prepayment,2980
+1068,EV Smart,Direct Debit,3736
+1069,Fixed 12M,Credit/Debit Card,3309
+1070,Fixed 12M,Direct Debit,3171
+1071,Fixed 12M,Direct Debit,4955
+1072,Fixed 12M,Direct Debit,4441
+1073,Fixed 12M,Direct Debit,3609
+1074,EV Smart,Direct Debit,1656
+1075,EV Smart,Direct Debit,3211
+1076,Fixed 12M,Direct Debit,5662
+1077,Fixed 24M,Direct Debit,3315
+1078,Fixed 12M,Credit/Debit Card,4382
+1079,Variable,Direct Debit,4653
+1080,Variable,Direct Debit,3675
+1081,Fixed 12M,Direct Debit,2826
+1082,Fixed 12M,Direct Debit,1551
+1083,Variable,Credit/Debit Card,4047
+1084,Variable,Direct Debit,2848
+1085,Fixed 24M,Direct Debit,3640
+1086,Fixed 24M,Direct Debit,2500
+1087,Fixed 12M,Direct Debit,3287
+1088,EV Smart,Credit/Debit Card,3526
+1089,Fixed 12M,Direct Debit,3714
+1090,Variable,Credit/Debit Card,2608
+1091,Fixed 24M,Direct Debit,4457
+1092,Fixed 24M,Direct Debit,3022
+1093,Fixed 24M,Prepayment,2160
+1094,Fixed 12M,Direct Debit,3412
+1095,Fixed 12M,Direct Debit,3527
+1096,EV Smart,Direct Debit,3628
+1097,Fixed 12M,Direct Debit,4589
+1098,Variable,Direct Debit,3310
+1099,Fixed 12M,Direct Debit,3404
+1100,Fixed 12M,Direct Debit,2617
+1101,Variable,Direct Debit,4156
+1102,Variable,Direct Debit,3647
+1103,Variable,Direct Debit,3163
+1104,EV Smart,Direct Debit,1976
+1105,Fixed 12M,Direct Debit,4655
+1106,Fixed 12M,Prepayment,2517
+1107,Variable,Direct Debit,3026
+1108,Fixed 24M,Credit/Debit Card,3786
+1109,Fixed 12M,Direct Debit,2542
+1110,EV Smart,Direct Debit,2305
+1111,Fixed 12M,Direct Debit,1800
+1112,EV Smart,Direct Debit,4076
+1113,EV Smart,Direct Debit,3063
+1114,Fixed 24M,Direct Debit,5841
+1115,Fixed 24M,Direct Debit,2704
+1116,Fixed 12M,Prepayment,2762
+1117,Variable,Direct Debit,3047
+1118,Fixed 12M,Direct Debit,3694
+1119,Fixed 12M,Credit/Debit Card,3123
+1120,EV Smart,Direct Debit,3989
+1121,Variable,Direct Debit,2717
+1122,Variable,Direct Debit,2394
+1123,EV Smart,Prepayment,2061
+1124,Fixed 24M,Credit/Debit Card,1721
+1125,Fixed 24M,Direct Debit,3085
+1126,Fixed 12M,Direct Debit,3259
+1127,EV Smart,Prepayment,2994
+1128,Fixed 12M,Direct Debit,4494
+1129,Fixed 12M,Direct Debit,4482
+1130,Variable,Direct Debit,3232
+1131,EV Smart,Direct Debit,2064
+1132,Fixed 12M,Direct Debit,3046
+1133,EV Smart,Direct Debit,3020
+1134,EV Smart,Direct Debit,2974
+1135,Fixed 12M,Direct Debit,2941
+1136,EV Smart,Credit/Debit Card,2977
+1137,Fixed 24M,Direct Debit,3190
+1138,Fixed 24M,Direct Debit,2991
+1139,Fixed 24M,Direct Debit,3666
+1140,Variable,Direct Debit,3788
+1141,Fixed 12M,Direct Debit,2771
+1142,Fixed 24M,Direct Debit,4516
+1143,Fixed 24M,Credit/Debit Card,2715
+1144,EV Smart,Prepayment,2205
+1145,Variable,Direct Debit,3804
+1146,Variable,Direct Debit,2846
+1147,Fixed 24M,Direct Debit,3757
+1148,Variable,Credit/Debit Card,1577
+1149,Variable,Credit/Debit Card,4613
+1150,Variable,Direct Debit,4037
+1151,Variable,Direct Debit,2299
+1152,Fixed 24M,Credit/Debit Card,2316
+1153,EV Smart,Direct Debit,4837
+1154,Fixed 24M,Direct Debit,2910
+1155,EV Smart,Direct Debit,2832
+1156,Fixed 12M,Direct Debit,1687
+1157,Variable,Credit/Debit Card,3219
+1158,Variable,Prepayment,3317
+1159,Fixed 12M,Direct Debit,4072
+1160,Variable,Direct Debit,2380
+1161,Fixed 12M,Direct Debit,2283
+1162,EV Smart,Direct Debit,3860
+1163,Variable,Direct Debit,4305
+1164,Fixed 12M,Direct Debit,2243
+1165,Variable,Direct Debit,4365
+1166,EV Smart,Direct Debit,3530
+1167,Fixed 24M,Direct Debit,4373
+1168,Fixed 12M,Direct Debit,3443
+1169,Fixed 12M,Direct Debit,1482
+1170,EV Smart,Direct Debit,3378
+1171,EV Smart,Prepayment,4348
+1172,EV Smart,Direct Debit,2785
+1173,Fixed 12M,Direct Debit,3189
+1174,Fixed 24M,Credit/Debit Card,3359
+1175,Fixed 24M,Prepayment,1180
+1176,EV Smart,Direct Debit,4837
+1177,Fixed 12M,Credit/Debit Card,2778
+1178,Variable,Direct Debit,3904
+1179,Fixed 24M,Direct Debit,3430
+1180,EV Smart,Direct Debit,4506
+1181,Fixed 12M,Direct Debit,3824
+1182,Fixed 24M,Direct Debit,3312
+1183,Variable,Direct Debit,2785
+1184,Fixed 12M,Direct Debit,4138
+1185,Variable,Direct Debit,2001
+1186,Fixed 24M,Direct Debit,4016
+1187,Fixed 12M,Direct Debit,2620
+1188,Fixed 12M,Direct Debit,4501
+1189,EV Smart,Credit/Debit Card,3629
+1190,Fixed 12M,Credit/Debit Card,4015
+1191,Fixed 24M,Credit/Debit Card,3565
+1192,Fixed 12M,Direct Debit,2098
+1193,Fixed 24M,Credit/Debit Card,2811
+1194,Fixed 12M,Direct Debit,4037
+1195,EV Smart,Direct Debit,3633
+1196,Variable,Direct Debit,4444
+1197,Variable,Direct Debit,3822
+1198,Variable,Direct Debit,2726
+1199,Fixed 24M,Direct Debit,2863
+1200,Variable,Credit/Debit Card,3582
+1201,Fixed 12M,Direct Debit,1648
+1202,Fixed 12M,Direct Debit,4838
+1203,Fixed 12M,Prepayment,3853
+1204,Fixed 24M,Direct Debit,4481
+1205,Variable,Direct Debit,2235
+1206,Fixed 24M,Direct Debit,4495
+1207,Fixed 12M,Direct Debit,5285
+1208,EV Smart,Direct Debit,2443
+1209,EV Smart,Direct Debit,4117
+1210,Fixed 12M,Direct Debit,3500
+1211,Fixed 24M,Direct Debit,2264
+1212,Fixed 12M,Direct Debit,3894
+1213,Variable,Direct Debit,4166
+1214,Fixed 24M,Direct Debit,3019
+1215,EV Smart,Credit/Debit Card,4432
+1216,Fixed 12M,Direct Debit,2166
+1217,Fixed 24M,Direct Debit,2304
+1218,Fixed 24M,Direct Debit,3609
+1219,EV Smart,Direct Debit,3520
+1220,EV Smart,Direct Debit,2926
+1221,Fixed 12M,Direct Debit,4147
+1222,Fixed 12M,Credit/Debit Card,3924
+1223,Variable,Credit/Debit Card,4186
+1224,EV Smart,Direct Debit,3401
+1225,EV Smart,Credit/Debit Card,3982
+1226,Fixed 12M,Direct Debit,3143
+1227,Fixed 12M,Direct Debit,5143
+1228,EV Smart,Direct Debit,2849
+1229,Fixed 12M,Direct Debit,5184
+1230,Variable,Credit/Debit Card,3527
+1231,Fixed 12M,Direct Debit,2399
+1232,Fixed 12M,Direct Debit,4594
+1233,Fixed 12M,Prepayment,3600
+1234,Fixed 24M,Direct Debit,4180
+1235,Fixed 12M,Direct Debit,4479
+1236,EV Smart,Direct Debit,3770
+1237,EV Smart,Credit/Debit Card,3026
+1238,EV Smart,Credit/Debit Card,4280
+1239,Fixed 12M,Direct Debit,3500
+1240,EV Smart,Direct Debit,4048
+1241,Variable,Direct Debit,1777
+1242,EV Smart,Credit/Debit Card,3857
+1243,EV Smart,Direct Debit,2989
+1244,Variable,Direct Debit,4822
+1245,EV Smart,Prepayment,3998
+1246,Fixed 12M,Direct Debit,3691
+1247,Fixed 12M,Direct Debit,3889
+1248,Variable,Direct Debit,2701
+1249,Fixed 24M,Prepayment,4798
+1250,Variable,Direct Debit,5093
+1251,Fixed 24M,Direct Debit,3814
+1252,Fixed 12M,Direct Debit,4772
+1253,Fixed 12M,Direct Debit,3044
+1254,Fixed 24M,Direct Debit,2862
+1255,Fixed 12M,Direct Debit,3532
+1256,Fixed 12M,Prepayment,3847
+1257,EV Smart,Direct Debit,3184
+1258,Fixed 12M,Direct Debit,3930
+1259,EV Smart,Direct Debit,3745
+1260,Fixed 12M,Direct Debit,2701
+1261,Variable,Credit/Debit Card,3915
+1262,Fixed 12M,Direct Debit,4190
+1263,Fixed 24M,Direct Debit,3637
+1264,Fixed 12M,Direct Debit,4422
+1265,Fixed 12M,Direct Debit,2526
+1266,EV Smart,Direct Debit,3874
+1267,Fixed 24M,Direct Debit,2563
+1268,Fixed 24M,Credit/Debit Card,2608
+1269,Fixed 12M,Prepayment,2995
+1270,Fixed 24M,Direct Debit,2746
+1271,EV Smart,Prepayment,3061
+1272,Variable,Direct Debit,3328
+1273,Fixed 12M,Direct Debit,4169
+1274,Fixed 24M,Direct Debit,3243
+1275,Fixed 12M,Direct Debit,2231
+1276,Fixed 12M,Direct Debit,4412
+1277,EV Smart,Direct Debit,2830
+1278,Fixed 12M,Direct Debit,3453
+1279,Fixed 24M,Direct Debit,3857
+1280,Fixed 24M,Direct Debit,3659
+1281,Variable,Credit/Debit Card,4375
+1282,Fixed 24M,Direct Debit,3883
+1283,Fixed 12M,Direct Debit,2810
+1284,Fixed 12M,Direct Debit,5242
+1285,Fixed 24M,Direct Debit,3655
+1286,Fixed 12M,Credit/Debit Card,3382
+1287,Fixed 12M,Direct Debit,4271
+1288,Fixed 12M,Direct Debit,3699
+1289,Fixed 12M,Credit/Debit Card,3819
+1290,Fixed 12M,Direct Debit,5493
+1291,Fixed 12M,Direct Debit,3279
+1292,Fixed 24M,Direct Debit,3245
+1293,EV Smart,Prepayment,3593
+1294,Variable,Direct Debit,4357
+1295,EV Smart,Direct Debit,2294
+1296,Variable,Direct Debit,1927
+1297,Fixed 12M,Direct Debit,3030
+1298,Fixed 24M,Direct Debit,2192
+1299,Variable,Direct Debit,3160
+1300,Fixed 12M,Direct Debit,3901
+1301,EV Smart,Prepayment,2787
+1302,Fixed 12M,Credit/Debit Card,2358
+1303,EV Smart,Direct Debit,3555
+1304,Variable,Credit/Debit Card,4190
+1305,Variable,Direct Debit,2144
+1306,Variable,Direct Debit,4156
+1307,Variable,Direct Debit,4153
+1308,Fixed 12M,Credit/Debit Card,4263
+1309,Variable,Credit/Debit Card,4474
+1310,Fixed 12M,Direct Debit,5261
+1311,Variable,Prepayment,3215
+1312,Fixed 24M,Direct Debit,3587
+1313,Variable,Credit/Debit Card,3166
+1314,Fixed 24M,Prepayment,3501
+1315,Fixed 24M,Direct Debit,4726
+1316,Fixed 24M,Credit/Debit Card,2423
+1317,Variable,Direct Debit,2811
+1318,Fixed 12M,Direct Debit,4601
+1319,Fixed 12M,Direct Debit,4316
+1320,Fixed 12M,Direct Debit,3209
+1321,Variable,Prepayment,4183
+1322,EV Smart,Direct Debit,3772
+1323,Fixed 12M,Direct Debit,4700
+1324,Variable,Credit/Debit Card,3559
+1325,EV Smart,Prepayment,4320
+1326,Fixed 12M,Direct Debit,5613
+1327,Variable,Prepayment,3978
+1328,EV Smart,Direct Debit,3539
+1329,Fixed 24M,Credit/Debit Card,4077
+1330,Fixed 24M,Direct Debit,3207
+1331,EV Smart,Direct Debit,5410
+1332,Fixed 12M,Direct Debit,3644
+1333,EV Smart,Direct Debit,3281
+1334,Variable,Direct Debit,2831
+1335,Fixed 24M,Direct Debit,4377
+1336,Fixed 12M,Direct Debit,4193
+1337,Fixed 24M,Prepayment,3102
+1338,Fixed 12M,Direct Debit,3961
+1339,Fixed 12M,Direct Debit,2293
+1340,Fixed 12M,Direct Debit,3647
+1341,Fixed 24M,Direct Debit,3862
+1342,Variable,Credit/Debit Card,4865
+1343,Variable,Credit/Debit Card,2883
+1344,Variable,Direct Debit,2477
+1345,Fixed 12M,Direct Debit,2783
+1346,Fixed 12M,Credit/Debit Card,2430
+1347,Fixed 12M,Direct Debit,4569
+1348,EV Smart,Credit/Debit Card,4738
+1349,Fixed 12M,Direct Debit,3756
+1350,EV Smart,Credit/Debit Card,4477
+1351,Fixed 24M,Direct Debit,3607
+1352,Fixed 12M,Direct Debit,3423
+1353,Variable,Prepayment,3233
+1354,Fixed 24M,Direct Debit,3251
+1355,Variable,Direct Debit,2261
+1356,Variable,Direct Debit,3711
+1357,Fixed 12M,Direct Debit,3467
+1358,Fixed 12M,Direct Debit,4096
+1359,EV Smart,Direct Debit,3574
+1360,Variable,Direct Debit,3369
+1361,Fixed 12M,Direct Debit,2803
+1362,EV Smart,Credit/Debit Card,3557
+1363,Fixed 24M,Direct Debit,4090
+1364,Variable,Direct Debit,2585
+1365,Fixed 12M,Direct Debit,3569
+1366,Variable,Direct Debit,3686
+1367,Variable,Direct Debit,2925
+1368,Fixed 12M,Direct Debit,3029
+1369,Fixed 12M,Direct Debit,3684
+1370,Variable,Direct Debit,2593
+1371,Fixed 12M,Direct Debit,3779
+1372,EV Smart,Direct Debit,2783
+1373,Fixed 24M,Direct Debit,4350
+1374,Fixed 12M,Direct Debit,5370
+1375,EV Smart,Direct Debit,2811
+1376,Fixed 12M,Direct Debit,3927
+1377,Fixed 24M,Credit/Debit Card,2918
+1378,Fixed 12M,Direct Debit,4332
+1379,EV Smart,Direct Debit,2487
+1380,Variable,Direct Debit,3884
+1381,Fixed 12M,Direct Debit,2801
+1382,Variable,Direct Debit,3334
+1383,Fixed 12M,Direct Debit,2675
+1384,EV Smart,Credit/Debit Card,4157
+1385,Fixed 12M,Direct Debit,2830
+1386,Variable,Prepayment,3941
+1387,Fixed 24M,Direct Debit,3224
+1388,Variable,Direct Debit,3408
+1389,Fixed 24M,Direct Debit,3618
+1390,EV Smart,Direct Debit,2890
+1391,Fixed 12M,Direct Debit,3668
+1392,Fixed 12M,Direct Debit,4724
+1393,Fixed 24M,Direct Debit,2877
+1394,Fixed 12M,Prepayment,4437
+1395,EV Smart,Credit/Debit Card,4698
+1396,Fixed 12M,Direct Debit,2847
+1397,Fixed 12M,Direct Debit,2335
+1398,Fixed 24M,Direct Debit,3741
+1399,Variable,Direct Debit,3062
+1400,Fixed 12M,Direct Debit,4994
+1401,Fixed 12M,Direct Debit,3527
+1402,Fixed 12M,Direct Debit,2858
+1403,EV Smart,Direct Debit,2582
+1404,Fixed 24M,Prepayment,4371
+1405,EV Smart,Direct Debit,3043
+1406,Variable,Prepayment,3535
+1407,Variable,Direct Debit,4264
+1408,Fixed 24M,Direct Debit,3112
+1409,Variable,Direct Debit,3463
+1410,Fixed 12M,Direct Debit,3486
+1411,Fixed 12M,Direct Debit,4046
+1412,Fixed 12M,Direct Debit,3972
+1413,Fixed 12M,Direct Debit,3323
+1414,EV Smart,Direct Debit,3550
+1415,Variable,Direct Debit,3202
+1416,Fixed 12M,Direct Debit,2317
+1417,Fixed 12M,Direct Debit,3706
+1418,Fixed 24M,Direct Debit,5013
+1419,EV Smart,Direct Debit,2793
+1420,Fixed 12M,Direct Debit,2881
+1421,Fixed 24M,Prepayment,2803
+1422,Fixed 12M,Direct Debit,4079
+1423,Fixed 12M,Credit/Debit Card,3858
+1424,EV Smart,Direct Debit,3373
+1425,Variable,Direct Debit,2765
+1426,Fixed 12M,Direct Debit,3573
+1427,Variable,Direct Debit,2248
+1428,Fixed 24M,Direct Debit,3614
+1429,EV Smart,Credit/Debit Card,4197
+1430,Fixed 24M,Direct Debit,2499
+1431,Fixed 24M,Direct Debit,2273
+1432,EV Smart,Direct Debit,4763
+1433,Fixed 24M,Prepayment,3010
+1434,Fixed 12M,Direct Debit,4408
+1435,Fixed 12M,Direct Debit,3376
+1436,Fixed 12M,Direct Debit,3370
+1437,Variable,Credit/Debit Card,3850
+1438,EV Smart,Prepayment,2792
+1439,Fixed 24M,Direct Debit,3605
+1440,Variable,Credit/Debit Card,3194
+1441,Fixed 12M,Credit/Debit Card,2443
+1442,Fixed 24M,Direct Debit,3769
+1443,Fixed 12M,Direct Debit,3289
+1444,Variable,Direct Debit,3374
+1445,Fixed 12M,Prepayment,2531
+1446,Fixed 24M,Direct Debit,4773
+1447,Variable,Credit/Debit Card,4201
+1448,Variable,Direct Debit,4271
+1449,Fixed 24M,Credit/Debit Card,3255
+1450,Fixed 24M,Direct Debit,2116
+1451,Fixed 24M,Direct Debit,5062
+1452,Variable,Credit/Debit Card,3451
+1453,Fixed 24M,Credit/Debit Card,2900
+1454,Fixed 12M,Credit/Debit Card,3833
+1455,Variable,Direct Debit,4433
+1456,Fixed 24M,Direct Debit,3481
+1457,Fixed 24M,Direct Debit,4522
+1458,Fixed 12M,Direct Debit,4366
+1459,Fixed 24M,Direct Debit,2638
+1460,Fixed 12M,Direct Debit,2960
+1461,EV Smart,Direct Debit,4266
+1462,Fixed 12M,Prepayment,1329
+1463,Fixed 24M,Direct Debit,3380
+1464,EV Smart,Direct Debit,2355
+1465,Fixed 12M,Direct Debit,3118
+1466,Variable,Direct Debit,3260
+1467,EV Smart,Direct Debit,3213
+1468,Variable,Prepayment,3058
+1469,Variable,Credit/Debit Card,2622
+1470,Fixed 24M,Prepayment,5333
+1471,Variable,Prepayment,4993
+1472,Variable,Direct Debit,2570
+1473,Fixed 12M,Direct Debit,4765
+1474,Fixed 12M,Direct Debit,3180
+1475,Fixed 24M,Direct Debit,3603
+1476,Variable,Direct Debit,3449
+1477,Variable,Direct Debit,2972
+1478,Variable,Direct Debit,4287
+1479,Fixed 12M,Direct Debit,3600
+1480,Variable,Direct Debit,3118
+1481,Fixed 24M,Direct Debit,2456
+1482,Fixed 24M,Direct Debit,2785
+1483,Fixed 12M,Direct Debit,2186
+1484,Fixed 12M,Direct Debit,3509
+1485,Fixed 12M,Credit/Debit Card,2542
+1486,Fixed 12M,Direct Debit,3287
+1487,Fixed 24M,Direct Debit,4596
+1488,Fixed 12M,Credit/Debit Card,4459
+1489,EV Smart,Direct Debit,3474
+1490,Fixed 12M,Direct Debit,3430
+1491,Fixed 12M,Direct Debit,5003
+1492,EV Smart,Direct Debit,3916
+1493,Fixed 12M,Credit/Debit Card,3237
+1494,Fixed 24M,Credit/Debit Card,2359
+1495,EV Smart,Direct Debit,3815
+1496,Fixed 24M,Direct Debit,4163
+1497,EV Smart,Direct Debit,2994
+1498,Fixed 12M,Direct Debit,3732
+1499,Variable,Direct Debit,3209
+1500,Fixed 24M,Direct Debit,3352
+1501,Fixed 24M,Direct Debit,1509
+1502,Fixed 12M,Direct Debit,3322
+1503,Fixed 12M,Direct Debit,4275
+1504,Fixed 12M,Direct Debit,2994
+1505,EV Smart,Direct Debit,3542
+1506,EV Smart,Credit/Debit Card,2895
+1507,Fixed 24M,Direct Debit,3788
+1508,Fixed 24M,Direct Debit,3326
+1509,Variable,Prepayment,2748
+1510,Variable,Direct Debit,4566
+1511,EV Smart,Direct Debit,4243
+1512,Variable,Direct Debit,3016
+1513,Fixed 12M,Direct Debit,3898
+1514,Fixed 12M,Direct Debit,3929
+1515,Fixed 12M,Direct Debit,4013
+1516,Fixed 24M,Direct Debit,2144
+1517,Variable,Credit/Debit Card,4305
+1518,Fixed 12M,Direct Debit,3044
+1519,Variable,Direct Debit,3213
+1520,Fixed 12M,Credit/Debit Card,5610
+1521,Variable,Direct Debit,3741
+1522,Fixed 12M,Credit/Debit Card,3190
+1523,Fixed 24M,Direct Debit,1735
+1524,EV Smart,Credit/Debit Card,4611
+1525,Fixed 12M,Direct Debit,2423
+1526,Fixed 12M,Credit/Debit Card,2697
+1527,Fixed 12M,Prepayment,3234
+1528,EV Smart,Direct Debit,4633
+1529,EV Smart,Direct Debit,4118
+1530,EV Smart,Direct Debit,3373
+1531,Fixed 24M,Direct Debit,3746
+1532,Variable,Direct Debit,3019
+1533,Fixed 12M,Direct Debit,3611
+1534,Fixed 12M,Direct Debit,3558
+1535,Fixed 12M,Direct Debit,4275
+1536,Fixed 12M,Direct Debit,4273
+1537,Fixed 24M,Direct Debit,3895
+1538,Fixed 12M,Direct Debit,3210
+1539,Fixed 24M,Direct Debit,4093
+1540,Variable,Direct Debit,3426
+1541,Fixed 12M,Direct Debit,2634
+1542,EV Smart,Direct Debit,3177
+1543,Fixed 12M,Direct Debit,3567
+1544,Variable,Direct Debit,4228
+1545,Fixed 24M,Credit/Debit Card,3353
+1546,Variable,Direct Debit,2532
+1547,Fixed 24M,Direct Debit,3545
+1548,Fixed 12M,Direct Debit,3590
+1549,EV Smart,Credit/Debit Card,3648
+1550,Variable,Prepayment,4235
+1551,Fixed 24M,Direct Debit,4315
+1552,Variable,Direct Debit,3024
+1553,EV Smart,Credit/Debit Card,3007
+1554,Fixed 12M,Direct Debit,2667
+1555,Fixed 12M,Direct Debit,4059
+1556,EV Smart,Direct Debit,4659
+1557,Fixed 12M,Direct Debit,3247
+1558,Variable,Prepayment,3306
+1559,Variable,Prepayment,4673
+1560,Fixed 12M,Credit/Debit Card,3904
+1561,EV Smart,Direct Debit,3848
+1562,Variable,Credit/Debit Card,2547
+1563,Fixed 12M,Direct Debit,4042
+1564,EV Smart,Direct Debit,2756
+1565,Fixed 12M,Credit/Debit Card,2592
+1566,Fixed 24M,Direct Debit,3222
+1567,Fixed 12M,Direct Debit,3031
+1568,Fixed 24M,Direct Debit,3322
+1569,Fixed 24M,Credit/Debit Card,2347
+1570,EV Smart,Direct Debit,4267
+1571,Fixed 12M,Direct Debit,4402
+1572,Variable,Direct Debit,1942
+1573,Variable,Credit/Debit Card,4282
+1574,Fixed 12M,Credit/Debit Card,2851
+1575,Fixed 12M,Direct Debit,4185
+1576,Fixed 12M,Direct Debit,3445
+1577,Fixed 24M,Direct Debit,3523
+1578,Fixed 24M,Prepayment,3351
+1579,Fixed 24M,Direct Debit,4469
+1580,Fixed 12M,Prepayment,2508
+1581,Fixed 12M,Direct Debit,3986
+1582,Fixed 24M,Credit/Debit Card,4381
+1583,Fixed 24M,Credit/Debit Card,4073
+1584,EV Smart,Direct Debit,5359
+1585,Fixed 12M,Prepayment,3076
+1586,Fixed 24M,Direct Debit,4265
+1587,Fixed 12M,Direct Debit,3415
+1588,Fixed 12M,Direct Debit,4486
+1589,Variable,Credit/Debit Card,3493
+1590,Fixed 24M,Direct Debit,3189
+1591,EV Smart,Direct Debit,4544
+1592,Fixed 12M,Direct Debit,3106
+1593,Fixed 12M,Direct Debit,2369
+1594,Variable,Direct Debit,3086
+1595,Fixed 24M,Direct Debit,3995
+1596,Fixed 12M,Credit/Debit Card,4613
+1597,Fixed 12M,Direct Debit,3588
+1598,Fixed 12M,Direct Debit,4554
+1599,Variable,Direct Debit,2413
+1600,Fixed 12M,Direct Debit,3145
+1601,Fixed 12M,Credit/Debit Card,3269
+1602,Fixed 12M,Prepayment,3408
+1603,Fixed 12M,Direct Debit,3567
+1604,Fixed 12M,Credit/Debit Card,4052
+1605,Fixed 24M,Credit/Debit Card,3144
+1606,Fixed 12M,Credit/Debit Card,3611
+1607,Variable,Direct Debit,3463
+1608,EV Smart,Prepayment,2759
+1609,Fixed 24M,Direct Debit,3409
+1610,Variable,Direct Debit,3385
+1611,Fixed 24M,Direct Debit,3367
+1612,EV Smart,Direct Debit,3525
+1613,Fixed 12M,Direct Debit,3560
+1614,Fixed 12M,Direct Debit,3154
+1615,Fixed 24M,Direct Debit,4518
+1616,EV Smart,Credit/Debit Card,2564
+1617,Fixed 24M,Credit/Debit Card,2923
+1618,Fixed 24M,Direct Debit,5723
+1619,Variable,Credit/Debit Card,2669
+1620,Fixed 24M,Credit/Debit Card,2416
+1621,Fixed 12M,Credit/Debit Card,4087
+1622,Fixed 24M,Direct Debit,1838
+1623,EV Smart,Direct Debit,3311
+1624,Fixed 12M,Prepayment,5216
+1625,Fixed 24M,Direct Debit,2264
+1626,Fixed 12M,Direct Debit,1914
+1627,Fixed 24M,Direct Debit,2300
+1628,Fixed 12M,Direct Debit,4218
+1629,Fixed 24M,Direct Debit,4399
+1630,Variable,Direct Debit,3089
+1631,Fixed 12M,Direct Debit,4046
+1632,Fixed 24M,Credit/Debit Card,4612
+1633,Variable,Credit/Debit Card,4929
+1634,Variable,Direct Debit,3302
+1635,EV Smart,Prepayment,1658
+1636,Fixed 12M,Direct Debit,2843
+1637,Fixed 12M,Direct Debit,3158
+1638,EV Smart,Credit/Debit Card,3292
+1639,Variable,Credit/Debit Card,3349
+1640,Fixed 24M,Prepayment,4395
+1641,Variable,Direct Debit,4519
+1642,Fixed 24M,Credit/Debit Card,3362
+1643,Fixed 24M,Direct Debit,4378
+1644,Fixed 12M,Credit/Debit Card,3786
+1645,Variable,Credit/Debit Card,3551
+1646,Fixed 24M,Direct Debit,4225
+1647,Variable,Direct Debit,3557
+1648,EV Smart,Credit/Debit Card,5146
+1649,Variable,Direct Debit,2349
+1650,Fixed 12M,Direct Debit,3087
+1651,Fixed 12M,Credit/Debit Card,3398
+1652,Fixed 12M,Direct Debit,3851
+1653,Fixed 12M,Credit/Debit Card,4514
+1654,Fixed 12M,Direct Debit,3480
+1655,Variable,Direct Debit,2362
+1656,Fixed 24M,Credit/Debit Card,4174
+1657,Fixed 12M,Direct Debit,4103
+1658,Fixed 12M,Direct Debit,1946
+1659,Fixed 12M,Credit/Debit Card,3496
+1660,Fixed 24M,Direct Debit,2227
+1661,Fixed 24M,Direct Debit,2968
+1662,Variable,Direct Debit,2777
+1663,EV Smart,Credit/Debit Card,4147
+1664,EV Smart,Credit/Debit Card,3593
+1665,Variable,Credit/Debit Card,2471
+1666,Fixed 12M,Direct Debit,4204
+1667,Variable,Credit/Debit Card,2352
+1668,Fixed 12M,Direct Debit,3764
+1669,Variable,Direct Debit,2848
+1670,Fixed 12M,Direct Debit,3207
+1671,Variable,Credit/Debit Card,3903
+1672,Variable,Credit/Debit Card,3917
+1673,Variable,Direct Debit,4569
+1674,EV Smart,Direct Debit,3434
+1675,Fixed 12M,Credit/Debit Card,3745
+1676,Fixed 12M,Direct Debit,3149
+1677,EV Smart,Prepayment,3645
+1678,Variable,Direct Debit,3851
+1679,Fixed 24M,Direct Debit,3421
+1680,Fixed 12M,Direct Debit,2056
+1681,Variable,Direct Debit,3765
+1682,EV Smart,Prepayment,3791
+1683,EV Smart,Direct Debit,2955
+1684,Fixed 12M,Credit/Debit Card,2472
+1685,Variable,Direct Debit,4680
+1686,EV Smart,Direct Debit,3893
+1687,Fixed 24M,Direct Debit,3316
+1688,Fixed 24M,Direct Debit,2590
+1689,Variable,Prepayment,2842
+1690,Fixed 12M,Direct Debit,4542
+1691,Fixed 24M,Direct Debit,3610
+1692,Fixed 12M,Direct Debit,3059
+1693,Fixed 12M,Direct Debit,3907
+1694,Fixed 12M,Direct Debit,2848
+1695,Fixed 12M,Credit/Debit Card,4700
+1696,Fixed 12M,Direct Debit,4582
+1697,Fixed 12M,Direct Debit,3126
+1698,EV Smart,Direct Debit,2997
+1699,Fixed 24M,Prepayment,1405
+1700,Variable,Direct Debit,2314
+1701,Fixed 12M,Direct Debit,2428
+1702,Fixed 12M,Direct Debit,3608
+1703,Fixed 24M,Direct Debit,3239
+1704,Fixed 12M,Direct Debit,2423
+1705,Fixed 12M,Direct Debit,3275
+1706,Fixed 24M,Credit/Debit Card,3904
+1707,Fixed 12M,Direct Debit,3922
+1708,Fixed 24M,Credit/Debit Card,1980
+1709,Fixed 24M,Direct Debit,3397
+1710,Fixed 12M,Direct Debit,2393
+1711,Fixed 12M,Direct Debit,4221
+1712,Variable,Direct Debit,4127
+1713,Fixed 24M,Credit/Debit Card,2781
+1714,Fixed 12M,Direct Debit,2887
+1715,EV Smart,Direct Debit,3130
+1716,Fixed 12M,Direct Debit,1697
+1717,Fixed 24M,Prepayment,3768
+1718,EV Smart,Direct Debit,3281
+1719,Fixed 12M,Prepayment,4276
+1720,Fixed 24M,Direct Debit,2621
+1721,Fixed 12M,Direct Debit,3004
+1722,Fixed 12M,Direct Debit,2294
+1723,Fixed 12M,Direct Debit,2696
+1724,EV Smart,Direct Debit,2554
+1725,Fixed 12M,Direct Debit,4296
+1726,Fixed 24M,Prepayment,2941
+1727,EV Smart,Credit/Debit Card,3599
+1728,Variable,Credit/Debit Card,3195
+1729,Fixed 24M,Direct Debit,2484
+1730,Fixed 12M,Direct Debit,3365
+1731,Fixed 24M,Direct Debit,3979
+1732,EV Smart,Credit/Debit Card,2533
+1733,Fixed 12M,Prepayment,4147
+1734,Fixed 12M,Direct Debit,2820
+1735,Variable,Direct Debit,3113
+1736,Fixed 12M,Direct Debit,3924
+1737,Fixed 12M,Direct Debit,2969
+1738,EV Smart,Direct Debit,3530
+1739,Fixed 12M,Direct Debit,3248
+1740,Variable,Credit/Debit Card,3603
+1741,Variable,Direct Debit,1595
+1742,Variable,Direct Debit,2036
+1743,Fixed 12M,Prepayment,3992
+1744,Fixed 12M,Direct Debit,4329
+1745,EV Smart,Direct Debit,2771
+1746,Fixed 12M,Direct Debit,3304
+1747,Fixed 12M,Direct Debit,3735
+1748,Variable,Direct Debit,4054
+1749,Fixed 12M,Credit/Debit Card,1877
+1750,Fixed 24M,Direct Debit,2791
+1751,Fixed 12M,Direct Debit,3233
+1752,Fixed 12M,Direct Debit,4062
+1753,Fixed 12M,Direct Debit,5498
+1754,Variable,Credit/Debit Card,3317
+1755,EV Smart,Credit/Debit Card,2374
+1756,Variable,Direct Debit,3821
+1757,Fixed 24M,Credit/Debit Card,4556
+1758,Fixed 24M,Direct Debit,3586
+1759,Fixed 24M,Prepayment,2774
+1760,Fixed 24M,Direct Debit,4266
+1761,Variable,Prepayment,4030
+1762,Fixed 12M,Credit/Debit Card,2679
+1763,Fixed 24M,Direct Debit,3805
+1764,Fixed 12M,Direct Debit,4297
+1765,Fixed 12M,Prepayment,4445
+1766,Variable,Credit/Debit Card,3446
+1767,Fixed 24M,Direct Debit,3213
+1768,Fixed 12M,Credit/Debit Card,4481
+1769,Fixed 12M,Direct Debit,2531
+1770,Fixed 24M,Direct Debit,3850
+1771,Variable,Direct Debit,2403
+1772,Variable,Direct Debit,4352
+1773,Variable,Credit/Debit Card,3293
+1774,Variable,Direct Debit,4514
+1775,EV Smart,Credit/Debit Card,3893
+1776,Fixed 24M,Direct Debit,2521
+1777,Fixed 12M,Direct Debit,4639
+1778,Fixed 12M,Direct Debit,4740
+1779,EV Smart,Direct Debit,4205
+1780,Fixed 12M,Direct Debit,2890
+1781,Variable,Direct Debit,3255
+1782,Fixed 24M,Direct Debit,3616
+1783,Fixed 24M,Direct Debit,2937
+1784,Fixed 24M,Direct Debit,4853
+1785,Variable,Direct Debit,3615
+1786,Fixed 24M,Credit/Debit Card,1337
+1787,Fixed 24M,Prepayment,3771
+1788,Fixed 12M,Direct Debit,3221
+1789,Fixed 24M,Direct Debit,3440
+1790,Variable,Direct Debit,3205
+1791,Variable,Prepayment,4145
+1792,Fixed 24M,Direct Debit,4395
+1793,Fixed 24M,Direct Debit,3726
+1794,Fixed 12M,Direct Debit,3228
+1795,Fixed 12M,Direct Debit,3466
+1796,EV Smart,Direct Debit,3515
+1797,Fixed 12M,Credit/Debit Card,2858
+1798,Fixed 12M,Direct Debit,3963
+1799,Fixed 12M,Direct Debit,3868
+1800,Variable,Direct Debit,4732
+1801,Variable,Direct Debit,4504
+1802,Fixed 12M,Prepayment,2951
+1803,Fixed 12M,Direct Debit,4156
+1804,Fixed 12M,Credit/Debit Card,2739
+1805,Variable,Direct Debit,4056
+1806,Fixed 24M,Direct Debit,3086
+1807,Variable,Prepayment,2681
+1808,Fixed 12M,Direct Debit,3724
+1809,Fixed 12M,Credit/Debit Card,1360
+1810,EV Smart,Direct Debit,2099
+1811,Variable,Credit/Debit Card,3358
+1812,Fixed 12M,Direct Debit,3565
+1813,Fixed 12M,Direct Debit,3204
+1814,Fixed 12M,Credit/Debit Card,2236
+1815,Variable,Prepayment,2845
+1816,Fixed 12M,Prepayment,3812
+1817,Variable,Credit/Debit Card,3965
+1818,EV Smart,Credit/Debit Card,3487
+1819,Fixed 12M,Direct Debit,4425
+1820,Fixed 12M,Direct Debit,3817
+1821,Fixed 24M,Direct Debit,2902
+1822,Fixed 24M,Direct Debit,3275
+1823,EV Smart,Direct Debit,2377
+1824,Fixed 24M,Direct Debit,3413
+1825,Fixed 24M,Direct Debit,4389
+1826,Fixed 12M,Direct Debit,4048
+1827,Variable,Direct Debit,4621
+1828,EV Smart,Direct Debit,3257
+1829,Fixed 12M,Direct Debit,4576
+1830,Variable,Credit/Debit Card,3345
+1831,Fixed 24M,Credit/Debit Card,4677
+1832,EV Smart,Direct Debit,3482
+1833,Variable,Direct Debit,4065
+1834,EV Smart,Direct Debit,4680
+1835,Fixed 24M,Direct Debit,3345
+1836,Fixed 24M,Direct Debit,3674
+1837,EV Smart,Direct Debit,4531
+1838,Variable,Direct Debit,3393
+1839,Fixed 12M,Direct Debit,2443
+1840,Fixed 12M,Prepayment,5214
+1841,Fixed 12M,Prepayment,3124
+1842,Fixed 12M,Direct Debit,3627
+1843,Fixed 24M,Direct Debit,4424
+1844,Variable,Direct Debit,3013
+1845,Fixed 12M,Direct Debit,2693
+1846,Fixed 12M,Prepayment,3702
+1847,Fixed 12M,Direct Debit,2065
+1848,Variable,Credit/Debit Card,3269
+1849,Fixed 24M,Direct Debit,3696
+1850,EV Smart,Prepayment,3284
+1851,Variable,Direct Debit,2265
+1852,Variable,Credit/Debit Card,4775
+1853,Variable,Direct Debit,3582
+1854,Variable,Direct Debit,4644
+1855,Fixed 12M,Direct Debit,3291
+1856,Variable,Direct Debit,2795
+1857,EV Smart,Prepayment,3715
+1858,Variable,Prepayment,3327
+1859,Variable,Credit/Debit Card,2557
+1860,EV Smart,Direct Debit,4675
+1861,Fixed 24M,Credit/Debit Card,3002
+1862,Fixed 12M,Direct Debit,2027
+1863,Fixed 24M,Direct Debit,4562
+1864,EV Smart,Direct Debit,3096
+1865,Variable,Direct Debit,3013
+1866,Fixed 12M,Direct Debit,2087
+1867,Fixed 12M,Direct Debit,4892
+1868,Fixed 24M,Direct Debit,2468
+1869,Variable,Credit/Debit Card,3546
+1870,Variable,Direct Debit,4230
+1871,Fixed 12M,Direct Debit,3837
+1872,Fixed 24M,Direct Debit,3452
+1873,Variable,Direct Debit,2138
+1874,Variable,Direct Debit,2852
+1875,Fixed 24M,Direct Debit,3650
+1876,Fixed 24M,Direct Debit,2870
+1877,Fixed 24M,Direct Debit,3662
+1878,Fixed 12M,Direct Debit,4045
+1879,Fixed 24M,Credit/Debit Card,4270
+1880,EV Smart,Direct Debit,2519
+1881,Variable,Direct Debit,5257
+1882,EV Smart,Credit/Debit Card,4113
+1883,Variable,Direct Debit,3498
+1884,Fixed 12M,Direct Debit,4371
+1885,Fixed 24M,Credit/Debit Card,5392
+1886,Fixed 12M,Direct Debit,2349
+1887,Fixed 12M,Direct Debit,3319
+1888,EV Smart,Direct Debit,1597
+1889,EV Smart,Direct Debit,3654
+1890,Fixed 12M,Direct Debit,3792
+1891,Fixed 12M,Direct Debit,3468
+1892,Variable,Direct Debit,2976
+1893,Fixed 12M,Direct Debit,1860
+1894,Fixed 24M,Direct Debit,3798
+1895,Variable,Direct Debit,4664
+1896,Fixed 24M,Direct Debit,3027
+1897,Fixed 12M,Direct Debit,3852
+1898,Fixed 12M,Direct Debit,2245
+1899,Variable,Prepayment,3865
+1900,Fixed 24M,Direct Debit,3185
+1901,Fixed 12M,Direct Debit,2890
+1902,Variable,Direct Debit,2891
+1903,Fixed 12M,Direct Debit,3185
+1904,Variable,Prepayment,3805
+1905,Fixed 12M,Direct Debit,2450
+1906,Variable,Prepayment,3182
+1907,Fixed 12M,Direct Debit,3466
+1908,Fixed 12M,Credit/Debit Card,2620
+1909,Fixed 12M,Direct Debit,4937
+1910,Fixed 12M,Credit/Debit Card,2817
+1911,Variable,Direct Debit,2964
+1912,EV Smart,Direct Debit,2717
+1913,Fixed 12M,Direct Debit,4938
+1914,Fixed 12M,Direct Debit,3942
+1915,EV Smart,Prepayment,2750
+1916,Variable,Direct Debit,4384
+1917,Fixed 24M,Direct Debit,3660
+1918,EV Smart,Credit/Debit Card,3705
+1919,Fixed 12M,Direct Debit,3224
+1920,Fixed 24M,Prepayment,2900
+1921,Fixed 12M,Credit/Debit Card,3770
+1922,Fixed 24M,Direct Debit,3063
+1923,Fixed 12M,Credit/Debit Card,4953
+1924,EV Smart,Direct Debit,2484
+1925,Fixed 12M,Direct Debit,4728
+1926,Fixed 24M,Direct Debit,3410
+1927,EV Smart,Direct Debit,3739
+1928,EV Smart,Credit/Debit Card,4166
+1929,Fixed 12M,Prepayment,2995
+1930,Fixed 24M,Direct Debit,4191
+1931,EV Smart,Direct Debit,1333
+1932,Fixed 24M,Prepayment,2924
+1933,Fixed 24M,Direct Debit,2760
+1934,EV Smart,Direct Debit,2497
+1935,EV Smart,Direct Debit,3328
+1936,Fixed 12M,Prepayment,3808
+1937,Variable,Direct Debit,4062
+1938,Fixed 24M,Credit/Debit Card,3692
+1939,Fixed 12M,Credit/Debit Card,2967
+1940,Fixed 12M,Direct Debit,3795
+1941,Fixed 12M,Direct Debit,3599
+1942,EV Smart,Credit/Debit Card,4248
+1943,Variable,Direct Debit,4121
+1944,EV Smart,Credit/Debit Card,3524
+1945,Fixed 24M,Prepayment,2782
+1946,Fixed 12M,Direct Debit,2977
+1947,Fixed 12M,Credit/Debit Card,3060
+1948,Fixed 12M,Credit/Debit Card,3247
+1949,Fixed 12M,Credit/Debit Card,3714
+1950,Fixed 12M,Direct Debit,4072
+1951,Fixed 12M,Direct Debit,3459
+1952,Fixed 24M,Direct Debit,3512
+1953,Variable,Direct Debit,3614
+1954,EV Smart,Direct Debit,3087
+1955,Variable,Credit/Debit Card,2759
+1956,Fixed 24M,Direct Debit,2095
+1957,Fixed 12M,Direct Debit,2943
+1958,EV Smart,Direct Debit,3878
+1959,Variable,Credit/Debit Card,2937
+1960,Fixed 12M,Direct Debit,3309
+1961,Fixed 12M,Direct Debit,3873
+1962,Variable,Direct Debit,3916
+1963,Fixed 12M,Credit/Debit Card,2636
+1964,Fixed 24M,Direct Debit,4297
+1965,Fixed 24M,Direct Debit,4401
+1966,Fixed 12M,Prepayment,2596
+1967,EV Smart,Credit/Debit Card,2840
+1968,Fixed 12M,Prepayment,4452
+1969,Fixed 12M,Direct Debit,3382
+1970,Fixed 12M,Direct Debit,1724
+1971,Variable,Credit/Debit Card,2380
+1972,Fixed 12M,Direct Debit,3300
+1973,Fixed 24M,Credit/Debit Card,2569
+1974,Fixed 12M,Direct Debit,3169
+1975,Variable,Direct Debit,3525
+1976,Fixed 12M,Direct Debit,4669
+1977,Fixed 12M,Direct Debit,3267
+1978,Variable,Direct Debit,4358
+1979,Variable,Direct Debit,4643
+1980,Fixed 12M,Prepayment,4647
+1981,Variable,Direct Debit,3727
+1982,EV Smart,Direct Debit,1929
+1983,Fixed 24M,Credit/Debit Card,3868
+1984,Fixed 12M,Direct Debit,4338
+1985,Fixed 12M,Direct Debit,3435
+1986,Variable,Credit/Debit Card,4895
+1987,Fixed 24M,Direct Debit,4187
+1988,Fixed 12M,Credit/Debit Card,3954
+1989,Variable,Credit/Debit Card,4369
+1990,EV Smart,Prepayment,3766
+1991,Fixed 12M,Direct Debit,1505
+1992,EV Smart,Direct Debit,3100
+1993,Fixed 12M,Direct Debit,4457
+1994,Variable,Direct Debit,2853
+1995,Fixed 24M,Credit/Debit Card,3321
+1996,Variable,Direct Debit,2664
+1997,Fixed 12M,Direct Debit,4927
+1998,Fixed 12M,Credit/Debit Card,4845
+1999,EV Smart,Direct Debit,2792
+2000,EV Smart,Direct Debit,3617
+2001,Fixed 12M,Direct Debit,2955
+2002,EV Smart,Credit/Debit Card,3991
+2003,Fixed 12M,Direct Debit,3907
+2004,Fixed 12M,Credit/Debit Card,4149
+2005,Variable,Direct Debit,3765
+2006,Fixed 12M,Credit/Debit Card,5848
+2007,Variable,Credit/Debit Card,2677
+2008,Fixed 12M,Direct Debit,2131
+2009,EV Smart,Direct Debit,3185
+2010,Fixed 12M,Direct Debit,2245
+2011,Fixed 12M,Credit/Debit Card,2306
+2012,Variable,Direct Debit,2698
+2013,Fixed 12M,Direct Debit,2762
+2014,EV Smart,Direct Debit,2736
+2015,Fixed 12M,Direct Debit,3914
+2016,Fixed 12M,Direct Debit,3095
+2017,Variable,Direct Debit,3356
+2018,Fixed 12M,Direct Debit,4215
+2019,Fixed 24M,Credit/Debit Card,2886
+2020,Variable,Direct Debit,3288
+2021,EV Smart,Direct Debit,3792
+2022,Variable,Prepayment,1946
+2023,Fixed 12M,Credit/Debit Card,1592
+2024,Fixed 12M,Prepayment,3776
+2025,Fixed 12M,Direct Debit,3893
+2026,EV Smart,Direct Debit,5151
+2027,EV Smart,Direct Debit,3626
+2028,Fixed 12M,Credit/Debit Card,4155
+2029,Fixed 24M,Direct Debit,3343
+2030,Fixed 12M,Direct Debit,3737
+2031,Fixed 24M,Direct Debit,4833
+2032,EV Smart,Direct Debit,1800
+2033,Variable,Direct Debit,3830
+2034,Fixed 24M,Direct Debit,5208
+2035,EV Smart,Direct Debit,3725
+2036,Fixed 12M,Direct Debit,4820
+2037,Fixed 12M,Prepayment,2996
+2038,Fixed 12M,Credit/Debit Card,3474
+2039,EV Smart,Prepayment,3526
+2040,Variable,Credit/Debit Card,1725
+2041,Fixed 24M,Direct Debit,2565
+2042,Fixed 24M,Direct Debit,2622
+2043,Fixed 12M,Direct Debit,4157
+2044,EV Smart,Direct Debit,4197
+2045,Variable,Direct Debit,3759
+2046,Fixed 12M,Direct Debit,4159
+2047,Variable,Direct Debit,3368
+2048,Fixed 24M,Direct Debit,4461
+2049,Fixed 12M,Direct Debit,3507
+2050,Fixed 24M,Direct Debit,3546
+2051,Fixed 24M,Credit/Debit Card,3287
+2052,Fixed 12M,Direct Debit,4047
+2053,Variable,Direct Debit,3163
+2054,Variable,Direct Debit,4281
+2055,Fixed 24M,Direct Debit,2594
+2056,Fixed 24M,Direct Debit,2620
+2057,Fixed 12M,Direct Debit,4049
+2058,EV Smart,Direct Debit,3429
+2059,Fixed 24M,Direct Debit,3136
+2060,Fixed 12M,Prepayment,4212
+2061,Fixed 24M,Prepayment,3014
+2062,Variable,Direct Debit,3339
+2063,Fixed 24M,Direct Debit,4619
+2064,Fixed 12M,Credit/Debit Card,4731
+2065,Variable,Direct Debit,4757
+2066,Fixed 12M,Direct Debit,3274
+2067,Fixed 12M,Direct Debit,4484
+2068,Fixed 12M,Prepayment,2740
+2069,EV Smart,Direct Debit,2774
+2070,Variable,Direct Debit,1619
+2071,Fixed 24M,Credit/Debit Card,4838
+2072,Fixed 12M,Direct Debit,2808
+2073,Variable,Direct Debit,3398
+2074,Variable,Prepayment,2771
+2075,Variable,Direct Debit,4056
+2076,EV Smart,Direct Debit,3199
+2077,Fixed 24M,Direct Debit,2456
+2078,EV Smart,Direct Debit,3853
+2079,Variable,Direct Debit,2353
+2080,Fixed 12M,Direct Debit,2830
+2081,Fixed 12M,Direct Debit,1814
+2082,Fixed 24M,Credit/Debit Card,2360
+2083,EV Smart,Direct Debit,3642
+2084,Fixed 24M,Direct Debit,1928
+2085,EV Smart,Direct Debit,2315
+2086,Fixed 12M,Credit/Debit Card,3498
+2087,Fixed 24M,Direct Debit,3065
+2088,Variable,Direct Debit,5093
+2089,Fixed 12M,Direct Debit,4967
+2090,Variable,Direct Debit,2805
+2091,EV Smart,Direct Debit,3945
+2092,Fixed 12M,Credit/Debit Card,4099
+2093,EV Smart,Direct Debit,3022
+2094,Fixed 12M,Direct Debit,2303
+2095,EV Smart,Direct Debit,3490
+2096,Fixed 24M,Credit/Debit Card,3361
+2097,Fixed 24M,Direct Debit,3151
+2098,Variable,Direct Debit,3853
+2099,Fixed 12M,Direct Debit,2899
+2100,Variable,Direct Debit,2578
+2101,Fixed 24M,Direct Debit,3587
+2102,Variable,Direct Debit,3808
+2103,Fixed 24M,Direct Debit,2558
+2104,Variable,Direct Debit,4242
+2105,EV Smart,Direct Debit,2083
+2106,Variable,Direct Debit,3037
+2107,Variable,Direct Debit,3293
+2108,EV Smart,Credit/Debit Card,2991
+2109,EV Smart,Prepayment,3047
+2110,Fixed 12M,Prepayment,4996
+2111,Fixed 12M,Credit/Debit Card,2819
+2112,Fixed 12M,Direct Debit,5452
+2113,Variable,Credit/Debit Card,3849
+2114,Fixed 24M,Direct Debit,3573
+2115,Variable,Direct Debit,3880
+2116,Fixed 12M,Direct Debit,5523
+2117,Fixed 24M,Direct Debit,2705
+2118,Fixed 12M,Credit/Debit Card,2603
+2119,Variable,Direct Debit,2896
+2120,Variable,Direct Debit,3525
+2121,Fixed 24M,Prepayment,2119
+2122,Variable,Direct Debit,3517
+2123,Fixed 12M,Direct Debit,4854
+2124,EV Smart,Prepayment,3621
+2125,Fixed 24M,Direct Debit,3265
+2126,Fixed 24M,Direct Debit,3005
+2127,Fixed 12M,Direct Debit,4218
+2128,Variable,Direct Debit,2839
+2129,Fixed 12M,Credit/Debit Card,4977
+2130,Variable,Direct Debit,5046
+2131,Fixed 12M,Direct Debit,3705
+2132,Fixed 24M,Direct Debit,3490
+2133,Fixed 24M,Direct Debit,4324
+2134,Variable,Prepayment,4375
+2135,Variable,Direct Debit,2855
+2136,Fixed 12M,Direct Debit,3078
+2137,Variable,Direct Debit,2442
+2138,Fixed 12M,Direct Debit,3827
+2139,Variable,Prepayment,4033
+2140,Variable,Direct Debit,2420
+2141,Fixed 24M,Direct Debit,3135
+2142,EV Smart,Direct Debit,2422
+2143,Fixed 12M,Credit/Debit Card,2780
+2144,Fixed 24M,Direct Debit,3940
+2145,Variable,Credit/Debit Card,2913
+2146,EV Smart,Direct Debit,3259
+2147,EV Smart,Credit/Debit Card,2198
+2148,Fixed 24M,Direct Debit,3649
+2149,Variable,Direct Debit,3464
+2150,Fixed 12M,Direct Debit,2916
+2151,Fixed 12M,Direct Debit,3348
+2152,EV Smart,Prepayment,3644
+2153,Variable,Credit/Debit Card,2848
+2154,Fixed 24M,Direct Debit,2318
+2155,Fixed 12M,Direct Debit,4944
+2156,Fixed 12M,Direct Debit,2993
+2157,EV Smart,Credit/Debit Card,3422
+2158,Fixed 24M,Direct Debit,4308
+2159,EV Smart,Direct Debit,6323
+2160,EV Smart,Direct Debit,2504
+2161,Fixed 24M,Direct Debit,3859
+2162,EV Smart,Direct Debit,2933
+2163,Variable,Direct Debit,3068
+2164,Fixed 24M,Direct Debit,2923
+2165,Variable,Prepayment,2599
+2166,Fixed 24M,Direct Debit,3466
+2167,Fixed 12M,Direct Debit,2320
+2168,Fixed 24M,Direct Debit,4257
+2169,Fixed 12M,Credit/Debit Card,3544
+2170,Fixed 24M,Direct Debit,3837
+2171,Fixed 12M,Direct Debit,3127
+2172,Variable,Direct Debit,3206
+2173,Variable,Direct Debit,3730
+2174,Fixed 12M,Direct Debit,2568
+2175,Variable,Credit/Debit Card,3213
+2176,Fixed 12M,Credit/Debit Card,2812
+2177,Fixed 24M,Direct Debit,2787
+2178,Fixed 24M,Direct Debit,1812
+2179,Fixed 24M,Prepayment,4571
+2180,Fixed 12M,Direct Debit,2950
+2181,Fixed 12M,Credit/Debit Card,4430
+2182,Fixed 12M,Direct Debit,4355
+2183,Fixed 12M,Prepayment,2471
+2184,Fixed 24M,Credit/Debit Card,2629
+2185,EV Smart,Prepayment,5548
+2186,Variable,Direct Debit,4900
+2187,Variable,Direct Debit,3474
+2188,Variable,Prepayment,3705
+2189,Fixed 24M,Direct Debit,2995
+2190,Fixed 12M,Direct Debit,3845
+2191,Variable,Credit/Debit Card,2926
+2192,Fixed 24M,Credit/Debit Card,1874
+2193,Fixed 24M,Prepayment,2442
+2194,Fixed 24M,Direct Debit,3516
+2195,EV Smart,Credit/Debit Card,2595
+2196,Fixed 24M,Credit/Debit Card,3446
+2197,Variable,Direct Debit,2640
+2198,EV Smart,Direct Debit,2874
+2199,Fixed 12M,Direct Debit,4182
+2200,Variable,Direct Debit,3697
+2201,Fixed 12M,Prepayment,3492
+2202,Fixed 12M,Direct Debit,4203
+2203,Fixed 12M,Credit/Debit Card,3884
+2204,Variable,Prepayment,4657
+2205,EV Smart,Direct Debit,3132
+2206,Fixed 12M,Credit/Debit Card,3156
+2207,EV Smart,Direct Debit,2459
+2208,EV Smart,Credit/Debit Card,3156
+2209,EV Smart,Direct Debit,4271
+2210,Variable,Prepayment,4539
+2211,Variable,Direct Debit,4268
+2212,Fixed 12M,Direct Debit,2064
+2213,Variable,Credit/Debit Card,4366
+2214,Variable,Direct Debit,2029
+2215,Fixed 12M,Direct Debit,4218
+2216,Variable,Direct Debit,3205
+2217,Fixed 12M,Credit/Debit Card,4062
+2218,EV Smart,Direct Debit,2434
+2219,Fixed 12M,Direct Debit,4436
+2220,Variable,Direct Debit,2328
+2221,Fixed 24M,Direct Debit,2965
+2222,Fixed 12M,Direct Debit,2701
+2223,Fixed 12M,Direct Debit,2096
+2224,Fixed 12M,Direct Debit,3575
+2225,Fixed 24M,Direct Debit,4944
+2226,Fixed 12M,Direct Debit,5633
+2227,Fixed 24M,Credit/Debit Card,3577
+2228,Fixed 12M,Direct Debit,4393
+2229,Fixed 12M,Direct Debit,3685
+2230,Variable,Direct Debit,3899
+2231,Fixed 12M,Direct Debit,3226
+2232,EV Smart,Credit/Debit Card,3656
+2233,Variable,Direct Debit,3929
+2234,Fixed 24M,Direct Debit,3037
+2235,EV Smart,Direct Debit,3438
+2236,Variable,Direct Debit,3453
+2237,Fixed 12M,Direct Debit,4161
+2238,Fixed 12M,Direct Debit,2647
+2239,Fixed 12M,Direct Debit,3458
+2240,Variable,Prepayment,5029
+2241,Fixed 12M,Direct Debit,4431
+2242,EV Smart,Direct Debit,4579
+2243,EV Smart,Prepayment,3519
+2244,Variable,Credit/Debit Card,3756
+2245,Fixed 24M,Direct Debit,4301
+2246,Fixed 12M,Credit/Debit Card,4748
+2247,EV Smart,Credit/Debit Card,1938
+2248,Fixed 24M,Direct Debit,2447
+2249,Fixed 24M,Direct Debit,4547
+2250,Fixed 12M,Direct Debit,3278
+2251,Variable,Prepayment,2962
+2252,Fixed 24M,Direct Debit,2496
+2253,Variable,Direct Debit,3055
+2254,EV Smart,Credit/Debit Card,2378
+2255,Fixed 24M,Direct Debit,5172
+2256,Fixed 24M,Direct Debit,3482
+2257,EV Smart,Direct Debit,3453
+2258,Fixed 12M,Direct Debit,3970
+2259,EV Smart,Credit/Debit Card,4269
+2260,Variable,Direct Debit,4256
+2261,Fixed 24M,Credit/Debit Card,4358
+2262,Variable,Direct Debit,2995
+2263,Fixed 12M,Direct Debit,3261
+2264,Fixed 24M,Prepayment,4115
+2265,EV Smart,Direct Debit,3078
+2266,Fixed 24M,Direct Debit,3495
+2267,Variable,Direct Debit,3819
+2268,Fixed 12M,Credit/Debit Card,4128
+2269,Fixed 24M,Direct Debit,2077
+2270,Fixed 12M,Direct Debit,4071
+2271,EV Smart,Direct Debit,3313
+2272,Fixed 24M,Direct Debit,4065
+2273,Fixed 24M,Credit/Debit Card,4121
+2274,Variable,Direct Debit,4786
+2275,Fixed 24M,Direct Debit,4582
+2276,Variable,Direct Debit,4577
+2277,EV Smart,Direct Debit,4654
+2278,Fixed 24M,Prepayment,3733
+2279,Fixed 12M,Direct Debit,3525
+2280,EV Smart,Prepayment,4198
+2281,Fixed 12M,Direct Debit,4085
+2282,Fixed 24M,Direct Debit,3252
+2283,Fixed 12M,Credit/Debit Card,3823
+2284,Fixed 12M,Direct Debit,3471
+2285,Fixed 12M,Credit/Debit Card,2816
+2286,Variable,Prepayment,4532
+2287,Fixed 12M,Direct Debit,3544
+2288,EV Smart,Direct Debit,5138
+2289,Fixed 12M,Credit/Debit Card,2199
+2290,Fixed 24M,Direct Debit,3054
+2291,Fixed 12M,Direct Debit,3526
+2292,Fixed 12M,Direct Debit,4409
+2293,Fixed 24M,Direct Debit,3819
+2294,Fixed 12M,Credit/Debit Card,3748
+2295,Fixed 12M,Direct Debit,2598
+2296,Fixed 12M,Direct Debit,2574
+2297,Fixed 12M,Direct Debit,3758
+2298,Fixed 12M,Direct Debit,2408
+2299,EV Smart,Direct Debit,3074
+2300,Variable,Credit/Debit Card,3900
+2301,Fixed 24M,Direct Debit,2714
+2302,Fixed 24M,Credit/Debit Card,4784
+2303,Fixed 12M,Credit/Debit Card,4479
+2304,EV Smart,Direct Debit,2242
+2305,EV Smart,Direct Debit,2754
+2306,Fixed 12M,Direct Debit,1671
+2307,EV Smart,Direct Debit,2873
+2308,Fixed 24M,Credit/Debit Card,4113
+2309,Fixed 12M,Credit/Debit Card,3168
+2310,Fixed 24M,Direct Debit,3868
+2311,Variable,Direct Debit,2282
+2312,Fixed 24M,Prepayment,4138
+2313,EV Smart,Prepayment,3055
+2314,EV Smart,Direct Debit,3509
+2315,Fixed 24M,Direct Debit,3425
+2316,EV Smart,Direct Debit,2482
+2317,Fixed 12M,Prepayment,2577
+2318,Fixed 12M,Direct Debit,4274
+2319,Fixed 12M,Direct Debit,3819
+2320,Variable,Direct Debit,4340
+2321,Variable,Direct Debit,3759
+2322,Fixed 24M,Direct Debit,3614
+2323,Fixed 12M,Prepayment,2119
+2324,EV Smart,Direct Debit,3283
+2325,Variable,Direct Debit,3478
+2326,EV Smart,Direct Debit,5062
+2327,Fixed 12M,Direct Debit,4049
+2328,Fixed 24M,Direct Debit,4728
+2329,Fixed 12M,Direct Debit,3978
+2330,Fixed 12M,Direct Debit,2930
+2331,Fixed 12M,Direct Debit,3593
+2332,Fixed 24M,Direct Debit,3688
+2333,Fixed 24M,Direct Debit,2748
+2334,Fixed 24M,Prepayment,3192
+2335,EV Smart,Prepayment,3335
+2336,Fixed 24M,Direct Debit,4784
+2337,Fixed 12M,Direct Debit,1835
+2338,Fixed 24M,Prepayment,4464
+2339,EV Smart,Direct Debit,2750
+2340,Variable,Credit/Debit Card,2402
+2341,Fixed 12M,Prepayment,4443
+2342,Fixed 12M,Direct Debit,4085
+2343,EV Smart,Direct Debit,4503
+2344,Variable,Prepayment,4140
+2345,Fixed 24M,Direct Debit,5147
+2346,EV Smart,Direct Debit,3946
+2347,Fixed 12M,Direct Debit,3374
+2348,Fixed 24M,Direct Debit,3774
+2349,Fixed 12M,Direct Debit,4494
+2350,Fixed 24M,Credit/Debit Card,2876
+2351,Variable,Prepayment,2978
+2352,Fixed 24M,Direct Debit,3252
+2353,EV Smart,Direct Debit,1816
+2354,Variable,Direct Debit,3610
+2355,Fixed 12M,Direct Debit,1991
+2356,Variable,Direct Debit,3542
+2357,Fixed 12M,Prepayment,4192
+2358,EV Smart,Credit/Debit Card,3118
+2359,Fixed 24M,Direct Debit,4841
+2360,Fixed 12M,Direct Debit,2331
+2361,Fixed 12M,Direct Debit,4453
+2362,Fixed 12M,Direct Debit,4040
+2363,Fixed 24M,Direct Debit,2127
+2364,EV Smart,Direct Debit,5668
+2365,Fixed 12M,Prepayment,3449
+2366,Fixed 12M,Direct Debit,2798
+2367,Fixed 24M,Direct Debit,2374
+2368,Fixed 12M,Credit/Debit Card,3323
+2369,Variable,Direct Debit,3398
+2370,Fixed 24M,Direct Debit,3582
+2371,Variable,Direct Debit,3261
+2372,Fixed 24M,Direct Debit,4006
+2373,EV Smart,Credit/Debit Card,3189
+2374,Fixed 24M,Direct Debit,1952
+2375,Fixed 12M,Credit/Debit Card,3380
+2376,Fixed 12M,Direct Debit,1606
+2377,Variable,Direct Debit,3783
+2378,Fixed 12M,Credit/Debit Card,2716
+2379,Variable,Direct Debit,3630
+2380,Variable,Direct Debit,4551
+2381,Variable,Direct Debit,2741
+2382,Variable,Direct Debit,4349
+2383,Fixed 12M,Direct Debit,3153
+2384,EV Smart,Direct Debit,4902
+2385,Fixed 24M,Direct Debit,3207
+2386,Fixed 12M,Direct Debit,2827
+2387,Fixed 24M,Prepayment,4049
+2388,Variable,Direct Debit,3151
+2389,Fixed 24M,Credit/Debit Card,2826
+2390,Fixed 12M,Direct Debit,3117
+2391,Fixed 12M,Direct Debit,3464
+2392,Fixed 12M,Credit/Debit Card,4573
+2393,Fixed 12M,Direct Debit,1952
+2394,Variable,Credit/Debit Card,3518
+2395,EV Smart,Direct Debit,3999
+2396,Fixed 12M,Direct Debit,3654
+2397,Fixed 12M,Direct Debit,4547
+2398,Fixed 24M,Direct Debit,3440
+2399,Fixed 24M,Credit/Debit Card,3352
+2400,Fixed 12M,Direct Debit,3973
+2401,Fixed 12M,Prepayment,3579
+2402,EV Smart,Prepayment,3187
+2403,Fixed 12M,Direct Debit,3912
+2404,EV Smart,Direct Debit,2977
+2405,Fixed 24M,Credit/Debit Card,3011
+2406,Fixed 12M,Prepayment,3077
+2407,Fixed 12M,Direct Debit,4582
+2408,EV Smart,Direct Debit,923
+2409,Fixed 24M,Direct Debit,3816
+2410,Fixed 24M,Direct Debit,3527
+2411,Fixed 12M,Direct Debit,2155
+2412,Fixed 24M,Credit/Debit Card,3747
+2413,Fixed 12M,Direct Debit,3880
+2414,Fixed 24M,Direct Debit,3971
+2415,EV Smart,Direct Debit,1378
+2416,EV Smart,Direct Debit,4593
+2417,Fixed 12M,Direct Debit,2909
+2418,Fixed 12M,Direct Debit,4049
+2419,EV Smart,Direct Debit,4092
+2420,Fixed 12M,Direct Debit,2798
+2421,Fixed 12M,Direct Debit,4028
+2422,EV Smart,Prepayment,3191
+2423,Fixed 24M,Direct Debit,1842
+2424,Fixed 12M,Direct Debit,4434
+2425,Variable,Direct Debit,2879
+2426,Fixed 12M,Prepayment,2816
+2427,Variable,Direct Debit,3177
+2428,Fixed 12M,Direct Debit,3717
+2429,Variable,Credit/Debit Card,3454
+2430,EV Smart,Direct Debit,3938
+2431,Variable,Direct Debit,2428
+2432,EV Smart,Direct Debit,2906
+2433,Fixed 12M,Direct Debit,3407
+2434,Variable,Direct Debit,5018
+2435,Fixed 12M,Credit/Debit Card,3408
+2436,EV Smart,Direct Debit,4368
+2437,EV Smart,Credit/Debit Card,3530
+2438,EV Smart,Direct Debit,3113
+2439,Fixed 12M,Credit/Debit Card,3302
+2440,Fixed 24M,Direct Debit,3365
+2441,EV Smart,Direct Debit,3982
+2442,Variable,Direct Debit,4599
+2443,Variable,Prepayment,3787
+2444,Fixed 12M,Direct Debit,4449
+2445,Fixed 12M,Direct Debit,2728
+2446,Fixed 12M,Direct Debit,3168
+2447,Fixed 12M,Direct Debit,2920
+2448,Fixed 12M,Direct Debit,3751
+2449,EV Smart,Direct Debit,3212
+2450,Fixed 12M,Direct Debit,4083
+2451,EV Smart,Direct Debit,2755
+2452,Fixed 24M,Direct Debit,3534
+2453,EV Smart,Direct Debit,4049
+2454,Fixed 24M,Credit/Debit Card,1847
+2455,Fixed 12M,Direct Debit,5197
+2456,Fixed 12M,Direct Debit,3273
+2457,EV Smart,Direct Debit,1879
+2458,Fixed 24M,Prepayment,3626
+2459,EV Smart,Prepayment,3526
+2460,EV Smart,Credit/Debit Card,3434
+2461,Variable,Direct Debit,4292
+2462,EV Smart,Direct Debit,4097
+2463,EV Smart,Direct Debit,3738
+2464,EV Smart,Direct Debit,3860
+2465,Fixed 12M,Direct Debit,3416
+2466,Fixed 12M,Credit/Debit Card,4920
+2467,Fixed 12M,Credit/Debit Card,2316
+2468,Fixed 24M,Credit/Debit Card,3611
+2469,Fixed 24M,Direct Debit,3552
+2470,Fixed 12M,Direct Debit,4150
+2471,Variable,Direct Debit,2824
+2472,Variable,Direct Debit,2105
+2473,Variable,Credit/Debit Card,3625
+2474,Fixed 24M,Direct Debit,3724
+2475,Variable,Direct Debit,4691
+2476,Fixed 12M,Direct Debit,2483
+2477,Variable,Direct Debit,4423
+2478,Fixed 12M,Credit/Debit Card,5393
+2479,Variable,Direct Debit,3197
+2480,Fixed 12M,Credit/Debit Card,2467
+2481,EV Smart,Direct Debit,3174
+2482,Variable,Direct Debit,3511
+2483,Fixed 12M,Credit/Debit Card,3951
+2484,Fixed 24M,Direct Debit,3026
+2485,EV Smart,Prepayment,4744
+2486,EV Smart,Direct Debit,2608
+2487,Variable,Direct Debit,2108
+2488,Fixed 24M,Direct Debit,4385
+2489,Fixed 12M,Prepayment,1680
+2490,Fixed 12M,Direct Debit,3336
+2491,Fixed 12M,Credit/Debit Card,5994
+2492,Variable,Direct Debit,3490
+2493,Fixed 12M,Direct Debit,2603
+2494,Fixed 24M,Direct Debit,3454
+2495,Fixed 24M,Direct Debit,3459
+2496,Fixed 24M,Direct Debit,3628
+2497,EV Smart,Credit/Debit Card,4029
+2498,EV Smart,Direct Debit,2668
+2499,EV Smart,Direct Debit,4850
+2500,Variable,Direct Debit,3696
+2501,EV Smart,Direct Debit,4081
+2502,Fixed 24M,Direct Debit,2997
+2503,Variable,Direct Debit,4529
+2504,Fixed 12M,Direct Debit,3294
+2505,Fixed 12M,Direct Debit,3722
+2506,Variable,Direct Debit,2753
+2507,Fixed 12M,Direct Debit,2702
+2508,EV Smart,Direct Debit,4050
+2509,Variable,Direct Debit,3145
+2510,Fixed 12M,Direct Debit,2816
+2511,EV Smart,Prepayment,2985
+2512,Fixed 12M,Credit/Debit Card,4059
+2513,EV Smart,Credit/Debit Card,2996
+2514,Fixed 24M,Direct Debit,3405
+2515,Variable,Credit/Debit Card,3512
+2516,Fixed 12M,Credit/Debit Card,1966
+2517,Fixed 24M,Credit/Debit Card,2323
+2518,Fixed 24M,Direct Debit,3769
+2519,Variable,Direct Debit,2910
+2520,Fixed 24M,Credit/Debit Card,4345
+2521,Fixed 12M,Direct Debit,4273
+2522,Fixed 12M,Direct Debit,4075
+2523,EV Smart,Direct Debit,4955
+2524,Variable,Direct Debit,3433
+2525,Fixed 12M,Direct Debit,4019
+2526,Fixed 12M,Direct Debit,3032
+2527,EV Smart,Direct Debit,5461
+2528,Fixed 12M,Direct Debit,5086
+2529,EV Smart,Direct Debit,3509
+2530,Fixed 24M,Direct Debit,3809
+2531,Variable,Direct Debit,4587
+2532,Fixed 12M,Direct Debit,3382
+2533,Fixed 12M,Credit/Debit Card,2974
+2534,Variable,Direct Debit,4199
+2535,Variable,Direct Debit,3562
+2536,Variable,Direct Debit,3646
+2537,Fixed 24M,Credit/Debit Card,2832
+2538,Variable,Direct Debit,2125
+2539,Variable,Direct Debit,3688
+2540,Fixed 24M,Direct Debit,4223
+2541,Variable,Direct Debit,3319
+2542,Variable,Credit/Debit Card,4649
+2543,EV Smart,Credit/Debit Card,2936
+2544,Fixed 12M,Direct Debit,2656
+2545,Fixed 24M,Direct Debit,3446
+2546,Fixed 12M,Direct Debit,3433
+2547,Fixed 12M,Direct Debit,4115
+2548,Fixed 12M,Direct Debit,2880
+2549,Fixed 12M,Direct Debit,4594
+2550,EV Smart,Direct Debit,5073
+2551,Fixed 24M,Direct Debit,3468
+2552,Variable,Prepayment,4499
+2553,Variable,Direct Debit,2654
+2554,Fixed 12M,Credit/Debit Card,4360
+2555,Variable,Credit/Debit Card,4337
+2556,EV Smart,Direct Debit,4190
+2557,Fixed 12M,Credit/Debit Card,3487
+2558,Fixed 12M,Direct Debit,1136
+2559,Fixed 24M,Direct Debit,2986
+2560,Variable,Direct Debit,2999
+2561,Variable,Prepayment,2717
+2562,Fixed 12M,Direct Debit,3597
+2563,Fixed 12M,Direct Debit,3164
+2564,Fixed 12M,Prepayment,2840
+2565,EV Smart,Direct Debit,2652
+2566,Fixed 12M,Direct Debit,2927
+2567,Fixed 12M,Credit/Debit Card,4397
+2568,EV Smart,Credit/Debit Card,2971
+2569,Variable,Prepayment,3088
+2570,EV Smart,Prepayment,3134
+2571,Variable,Direct Debit,3771
+2572,Fixed 12M,Credit/Debit Card,3864
+2573,EV Smart,Direct Debit,1064
+2574,Fixed 12M,Direct Debit,4317
+2575,EV Smart,Direct Debit,4649
+2576,Variable,Direct Debit,2659
+2577,Fixed 24M,Prepayment,2722
+2578,EV Smart,Prepayment,3139
+2579,EV Smart,Direct Debit,2895
+2580,Fixed 12M,Direct Debit,3679
+2581,Variable,Direct Debit,1942
+2582,Fixed 24M,Credit/Debit Card,2605
+2583,Fixed 12M,Credit/Debit Card,4731
+2584,EV Smart,Direct Debit,2757
+2585,Fixed 24M,Direct Debit,4494
+2586,Fixed 12M,Direct Debit,3784
+2587,Fixed 24M,Direct Debit,2052
+2588,Fixed 12M,Prepayment,4008
+2589,Variable,Direct Debit,3405
+2590,Variable,Direct Debit,3135
+2591,Variable,Direct Debit,3695
+2592,Fixed 24M,Direct Debit,3879
+2593,Fixed 24M,Prepayment,4066
+2594,Fixed 12M,Direct Debit,4442
+2595,Variable,Direct Debit,3826
+2596,EV Smart,Direct Debit,2399
+2597,Fixed 24M,Direct Debit,3121
+2598,Fixed 12M,Direct Debit,5854
+2599,Fixed 12M,Credit/Debit Card,4079
+2600,Fixed 24M,Direct Debit,5395
+2601,Fixed 12M,Direct Debit,4616
+2602,Variable,Direct Debit,3693
+2603,Fixed 12M,Direct Debit,3741
+2604,Fixed 12M,Direct Debit,3470
+2605,Fixed 24M,Direct Debit,2109
+2606,Fixed 12M,Credit/Debit Card,3514
+2607,Fixed 12M,Credit/Debit Card,4468
+2608,EV Smart,Direct Debit,3020
+2609,Fixed 12M,Direct Debit,3829
+2610,Variable,Direct Debit,4181
+2611,Fixed 12M,Direct Debit,2772
+2612,Fixed 12M,Credit/Debit Card,3138
+2613,EV Smart,Direct Debit,2685
+2614,Fixed 12M,Direct Debit,2842
+2615,Fixed 12M,Credit/Debit Card,2469
+2616,Fixed 12M,Credit/Debit Card,2779
+2617,Fixed 12M,Direct Debit,4635
+2618,Variable,Direct Debit,2767
+2619,EV Smart,Direct Debit,3601
+2620,EV Smart,Direct Debit,3097
+2621,Variable,Prepayment,4443
+2622,Fixed 12M,Credit/Debit Card,4548
+2623,Variable,Credit/Debit Card,4191
+2624,Fixed 12M,Direct Debit,3744
+2625,Variable,Credit/Debit Card,3315
+2626,Fixed 12M,Direct Debit,2546
+2627,Fixed 24M,Direct Debit,5054
+2628,Fixed 24M,Direct Debit,2892
+2629,EV Smart,Direct Debit,4030
+2630,Fixed 24M,Credit/Debit Card,4347
+2631,Variable,Direct Debit,3055
+2632,Fixed 12M,Direct Debit,4330
+2633,Fixed 12M,Direct Debit,4111
+2634,Variable,Direct Debit,4882
+2635,Fixed 24M,Direct Debit,3124
+2636,Variable,Direct Debit,2471
+2637,EV Smart,Credit/Debit Card,3095
+2638,Variable,Direct Debit,3667
+2639,Variable,Direct Debit,3546
+2640,EV Smart,Direct Debit,3185
+2641,Fixed 12M,Credit/Debit Card,1972
+2642,EV Smart,Direct Debit,3876
+2643,Fixed 24M,Direct Debit,5077
+2644,Fixed 12M,Direct Debit,3871
+2645,Fixed 12M,Direct Debit,3987
+2646,Variable,Direct Debit,3957
+2647,Fixed 24M,Credit/Debit Card,3817
+2648,EV Smart,Direct Debit,4245
+2649,EV Smart,Direct Debit,3816
+2650,Fixed 12M,Credit/Debit Card,3249
+2651,Fixed 12M,Direct Debit,2863
+2652,Fixed 12M,Direct Debit,3300
+2653,Fixed 12M,Direct Debit,3751
+2654,Variable,Direct Debit,3247
+2655,Fixed 12M,Direct Debit,3751
+2656,Variable,Direct Debit,3851
+2657,EV Smart,Credit/Debit Card,4166
+2658,Fixed 12M,Prepayment,4526
+2659,Fixed 24M,Direct Debit,3562
+2660,EV Smart,Direct Debit,2453
+2661,Variable,Direct Debit,3223
+2662,Fixed 12M,Credit/Debit Card,3535
+2663,Fixed 24M,Direct Debit,2031
+2664,Fixed 24M,Direct Debit,4610
+2665,EV Smart,Credit/Debit Card,3613
+2666,Fixed 12M,Credit/Debit Card,3805
+2667,Fixed 24M,Credit/Debit Card,4592
+2668,Variable,Direct Debit,2995
+2669,Fixed 12M,Credit/Debit Card,3959
+2670,EV Smart,Credit/Debit Card,3412
+2671,Fixed 12M,Direct Debit,3352
+2672,EV Smart,Direct Debit,2882
+2673,Fixed 12M,Direct Debit,4832
+2674,Variable,Prepayment,3199
+2675,Fixed 12M,Direct Debit,4059
+2676,EV Smart,Direct Debit,1999
+2677,Fixed 12M,Direct Debit,4443
+2678,Fixed 24M,Credit/Debit Card,4341
+2679,Fixed 24M,Direct Debit,3577
+2680,Fixed 12M,Direct Debit,3318
+2681,EV Smart,Direct Debit,3820
+2682,Fixed 12M,Prepayment,5331
+2683,EV Smart,Direct Debit,2089
+2684,Fixed 12M,Direct Debit,4125
+2685,Fixed 12M,Credit/Debit Card,2770
+2686,Fixed 12M,Direct Debit,3484
+2687,Fixed 12M,Prepayment,3301
+2688,Fixed 24M,Direct Debit,3157
+2689,Fixed 12M,Direct Debit,3491
+2690,EV Smart,Direct Debit,2592
+2691,Fixed 24M,Direct Debit,4323
+2692,Fixed 12M,Direct Debit,2064
+2693,Fixed 24M,Direct Debit,3931
+2694,Variable,Credit/Debit Card,3238
+2695,EV Smart,Direct Debit,2563
+2696,Fixed 24M,Direct Debit,3661
+2697,Fixed 12M,Direct Debit,2254
+2698,Variable,Prepayment,3531
+2699,Variable,Direct Debit,2361
+2700,Fixed 24M,Direct Debit,3869
+2701,Variable,Direct Debit,2760
+2702,Fixed 24M,Direct Debit,3139
+2703,Fixed 12M,Direct Debit,3735
+2704,Variable,Prepayment,2881
+2705,Variable,Direct Debit,3453
+2706,Fixed 24M,Credit/Debit Card,2288
+2707,Fixed 12M,Direct Debit,4004
+2708,Fixed 12M,Direct Debit,4911
+2709,EV Smart,Prepayment,5733
+2710,Variable,Direct Debit,3572
+2711,Fixed 24M,Prepayment,4130
+2712,Fixed 12M,Direct Debit,2075
+2713,Fixed 12M,Prepayment,4702
+2714,Fixed 12M,Direct Debit,4120
+2715,Fixed 12M,Direct Debit,3112
+2716,Fixed 24M,Direct Debit,4489
+2717,Variable,Direct Debit,3296
+2718,Variable,Direct Debit,3133
+2719,Fixed 12M,Direct Debit,3880
+2720,Variable,Direct Debit,2649
+2721,Variable,Direct Debit,4317
+2722,Variable,Credit/Debit Card,2655
+2723,Fixed 24M,Direct Debit,2659
+2724,Fixed 12M,Direct Debit,2772
+2725,Fixed 12M,Direct Debit,4107
+2726,Fixed 12M,Direct Debit,3006
+2727,Fixed 12M,Direct Debit,2421
+2728,EV Smart,Direct Debit,3015
+2729,EV Smart,Prepayment,3474
+2730,EV Smart,Credit/Debit Card,2555
+2731,EV Smart,Direct Debit,2578
+2732,Fixed 12M,Direct Debit,5189
+2733,Variable,Direct Debit,2811
+2734,Variable,Direct Debit,3241
+2735,EV Smart,Direct Debit,3206
+2736,EV Smart,Direct Debit,3162
+2737,EV Smart,Direct Debit,3997
+2738,EV Smart,Direct Debit,4258
+2739,Fixed 12M,Direct Debit,3255
+2740,Fixed 12M,Credit/Debit Card,2510
+2741,Fixed 12M,Direct Debit,4519
+2742,Fixed 12M,Credit/Debit Card,3423
+2743,Fixed 24M,Prepayment,4884
+2744,Fixed 24M,Direct Debit,1703
+2745,Variable,Direct Debit,3656
+2746,EV Smart,Direct Debit,5034
+2747,Fixed 12M,Prepayment,3217
+2748,EV Smart,Prepayment,3319
+2749,Fixed 24M,Direct Debit,3736
+2750,Fixed 12M,Direct Debit,3052
+2751,Fixed 24M,Credit/Debit Card,3250
+2752,Fixed 12M,Direct Debit,3229
+2753,Fixed 12M,Credit/Debit Card,2998
+2754,Variable,Prepayment,4483
+2755,Fixed 12M,Direct Debit,3868
+2756,Fixed 24M,Direct Debit,3700
+2757,Variable,Direct Debit,4146
+2758,Variable,Direct Debit,3288
+2759,Fixed 12M,Direct Debit,2880
+2760,Fixed 24M,Credit/Debit Card,3017
+2761,Fixed 12M,Prepayment,3501
+2762,Fixed 24M,Prepayment,2652
+2763,Fixed 12M,Direct Debit,3099
+2764,Fixed 12M,Credit/Debit Card,3087
+2765,Variable,Credit/Debit Card,5199
+2766,Fixed 24M,Direct Debit,1280
+2767,Fixed 12M,Direct Debit,3356
+2768,Fixed 24M,Direct Debit,4880
+2769,Fixed 24M,Prepayment,3597
+2770,Fixed 12M,Direct Debit,4102
+2771,EV Smart,Credit/Debit Card,3579
+2772,Variable,Direct Debit,2966
+2773,Fixed 24M,Credit/Debit Card,1706
+2774,Fixed 24M,Direct Debit,3664
+2775,Fixed 12M,Direct Debit,2879
+2776,Fixed 12M,Direct Debit,2859
+2777,Fixed 12M,Direct Debit,3100
+2778,EV Smart,Credit/Debit Card,4895
+2779,EV Smart,Direct Debit,5423
+2780,Fixed 12M,Direct Debit,3673
+2781,Variable,Direct Debit,3128
+2782,EV Smart,Direct Debit,2558
+2783,Variable,Direct Debit,3874
+2784,EV Smart,Direct Debit,4926
+2785,EV Smart,Prepayment,3302
+2786,Variable,Direct Debit,1596
+2787,Variable,Credit/Debit Card,4036
+2788,Variable,Prepayment,4288
+2789,EV Smart,Direct Debit,2231
+2790,Variable,Direct Debit,3641
+2791,EV Smart,Direct Debit,3860
+2792,Fixed 24M,Prepayment,3441
+2793,Fixed 12M,Prepayment,2867
+2794,Fixed 12M,Direct Debit,4312
+2795,Fixed 24M,Credit/Debit Card,3177
+2796,Fixed 12M,Direct Debit,2311
+2797,EV Smart,Prepayment,1860
+2798,EV Smart,Prepayment,4508
+2799,Fixed 12M,Direct Debit,3993
+2800,Variable,Direct Debit,3570
+2801,Variable,Direct Debit,3147
+2802,Variable,Direct Debit,3076
+2803,EV Smart,Credit/Debit Card,2639
+2804,EV Smart,Direct Debit,3154
+2805,Variable,Direct Debit,1803
+2806,Variable,Direct Debit,2911
+2807,Fixed 12M,Prepayment,3251
+2808,Fixed 24M,Direct Debit,3987
+2809,Variable,Direct Debit,3468
+2810,Fixed 12M,Direct Debit,4135
+2811,Fixed 24M,Prepayment,4579
+2812,Fixed 24M,Credit/Debit Card,4346
+2813,Fixed 12M,Direct Debit,3876
+2814,Fixed 24M,Direct Debit,3509
+2815,Variable,Direct Debit,2715
+2816,Fixed 24M,Direct Debit,4091
+2817,Fixed 12M,Direct Debit,4843
+2818,Fixed 12M,Prepayment,3773
+2819,Fixed 12M,Direct Debit,5033
+2820,Variable,Credit/Debit Card,2279
+2821,Fixed 12M,Direct Debit,2576
+2822,Fixed 24M,Credit/Debit Card,4184
+2823,Fixed 12M,Credit/Debit Card,3711
+2824,Fixed 12M,Direct Debit,4551
+2825,Variable,Direct Debit,3487
+2826,Variable,Direct Debit,2805
+2827,Fixed 12M,Direct Debit,3329
+2828,EV Smart,Direct Debit,2273
+2829,Fixed 12M,Direct Debit,2597
+2830,Fixed 24M,Prepayment,4277
+2831,Fixed 24M,Direct Debit,4198
+2832,Fixed 12M,Credit/Debit Card,3790
+2833,EV Smart,Direct Debit,2123
+2834,Fixed 12M,Credit/Debit Card,3213
+2835,Variable,Direct Debit,2520
+2836,EV Smart,Credit/Debit Card,4441
+2837,Fixed 12M,Direct Debit,3033
+2838,EV Smart,Direct Debit,2631
+2839,EV Smart,Direct Debit,3523
+2840,EV Smart,Direct Debit,2987
+2841,EV Smart,Direct Debit,4686
+2842,Variable,Direct Debit,2912
+2843,Variable,Direct Debit,2380
+2844,Fixed 24M,Credit/Debit Card,1777
+2845,Fixed 12M,Direct Debit,3475
+2846,Variable,Direct Debit,3050
+2847,Fixed 12M,Credit/Debit Card,2356
+2848,Fixed 24M,Direct Debit,4451
+2849,EV Smart,Direct Debit,4033
+2850,EV Smart,Direct Debit,3477
+2851,Fixed 12M,Prepayment,4591
+2852,Fixed 12M,Credit/Debit Card,4030
+2853,Variable,Credit/Debit Card,2841
+2854,Fixed 12M,Direct Debit,2668
+2855,Fixed 24M,Credit/Debit Card,4154
+2856,Fixed 12M,Direct Debit,3817
+2857,Fixed 12M,Direct Debit,3635
+2858,Fixed 12M,Direct Debit,2822
+2859,Fixed 12M,Direct Debit,3986
+2860,Variable,Direct Debit,2895
+2861,Fixed 12M,Direct Debit,3418
+2862,Variable,Direct Debit,4657
+2863,Fixed 24M,Direct Debit,2971
+2864,Fixed 12M,Credit/Debit Card,2241
+2865,EV Smart,Direct Debit,2657
+2866,EV Smart,Credit/Debit Card,4295
+2867,Variable,Direct Debit,3703
+2868,Fixed 12M,Credit/Debit Card,3396
+2869,Fixed 12M,Direct Debit,3092
+2870,Variable,Direct Debit,3888
+2871,Variable,Direct Debit,2820
+2872,Variable,Direct Debit,3744
+2873,Fixed 12M,Credit/Debit Card,2914
+2874,EV Smart,Direct Debit,2781
+2875,EV Smart,Direct Debit,2990
+2876,Fixed 24M,Credit/Debit Card,3199
+2877,Fixed 12M,Direct Debit,3460
+2878,Fixed 24M,Direct Debit,3688
+2879,Fixed 12M,Direct Debit,800
+2880,Fixed 12M,Direct Debit,2853
+2881,Variable,Direct Debit,3186
+2882,EV Smart,Direct Debit,4704
+2883,Fixed 12M,Prepayment,2635
+2884,Fixed 12M,Direct Debit,3630
+2885,Variable,Direct Debit,4696
+2886,Fixed 24M,Direct Debit,2449
+2887,Fixed 12M,Prepayment,3815
+2888,Variable,Credit/Debit Card,2858
+2889,EV Smart,Direct Debit,3096
+2890,Fixed 12M,Credit/Debit Card,2857
+2891,Fixed 24M,Direct Debit,2914
+2892,Variable,Direct Debit,5677
+2893,Fixed 24M,Direct Debit,4175
+2894,Fixed 12M,Direct Debit,4381
+2895,Variable,Direct Debit,3893
+2896,Fixed 24M,Prepayment,2214
+2897,Fixed 12M,Direct Debit,3815
+2898,Fixed 12M,Prepayment,4358
+2899,Fixed 12M,Direct Debit,2817
+2900,Fixed 24M,Direct Debit,4272
+2901,Variable,Direct Debit,4063
+2902,Fixed 12M,Direct Debit,4981
+2903,Fixed 12M,Direct Debit,3165
+2904,Fixed 24M,Direct Debit,2621
+2905,Fixed 12M,Direct Debit,3210
+2906,Variable,Direct Debit,4648
+2907,Fixed 12M,Credit/Debit Card,2037
+2908,Fixed 12M,Direct Debit,1845
+2909,EV Smart,Direct Debit,3571
+2910,EV Smart,Direct Debit,3145
+2911,Fixed 12M,Prepayment,3506
+2912,Variable,Credit/Debit Card,4256
+2913,Variable,Direct Debit,3057
+2914,Fixed 12M,Direct Debit,2001
+2915,Fixed 24M,Direct Debit,5135
+2916,Variable,Prepayment,2702
+2917,Variable,Direct Debit,2652
+2918,EV Smart,Direct Debit,4382
+2919,Fixed 12M,Direct Debit,3192
+2920,Fixed 12M,Direct Debit,3449
+2921,Variable,Prepayment,3886
+2922,Variable,Direct Debit,4366
+2923,Fixed 12M,Direct Debit,3233
+2924,Fixed 12M,Direct Debit,4715
+2925,Variable,Credit/Debit Card,1791
+2926,Variable,Credit/Debit Card,4107
+2927,EV Smart,Direct Debit,2828
+2928,Variable,Direct Debit,4597
+2929,Fixed 12M,Credit/Debit Card,3613
+2930,EV Smart,Direct Debit,2961
+2931,EV Smart,Direct Debit,4030
+2932,Fixed 12M,Direct Debit,4214
+2933,Fixed 24M,Prepayment,4013
+2934,Variable,Direct Debit,2676
+2935,Fixed 12M,Credit/Debit Card,3112
+2936,Variable,Direct Debit,3496
+2937,Fixed 24M,Direct Debit,3466
+2938,EV Smart,Direct Debit,4099
+2939,Fixed 12M,Direct Debit,1888
+2940,EV Smart,Direct Debit,3767
+2941,Fixed 24M,Direct Debit,3268
+2942,Fixed 12M,Direct Debit,2829
+2943,Variable,Credit/Debit Card,2906
+2944,Variable,Prepayment,3328
+2945,Fixed 24M,Direct Debit,800
+2946,Fixed 24M,Direct Debit,2938
+2947,Fixed 24M,Direct Debit,2799
+2948,EV Smart,Direct Debit,3926
+2949,Variable,Credit/Debit Card,2855
+2950,Variable,Direct Debit,3327
+2951,Fixed 24M,Direct Debit,4733
+2952,Variable,Credit/Debit Card,4295
+2953,EV Smart,Direct Debit,4221
+2954,Variable,Direct Debit,3100
+2955,Fixed 24M,Direct Debit,3934
+2956,Variable,Direct Debit,3312
+2957,Variable,Direct Debit,3343
+2958,Fixed 12M,Credit/Debit Card,3827
+2959,Variable,Credit/Debit Card,3022
+2960,Fixed 12M,Direct Debit,4694
+2961,Fixed 12M,Prepayment,3371
+2962,EV Smart,Direct Debit,3994
+2963,Variable,Credit/Debit Card,4664
+2964,Variable,Direct Debit,4325
+2965,Variable,Credit/Debit Card,2372
+2966,Variable,Prepayment,3855
+2967,Fixed 24M,Direct Debit,4180
+2968,Variable,Prepayment,4213
+2969,Fixed 24M,Credit/Debit Card,2609
+2970,EV Smart,Credit/Debit Card,2974
+2971,Fixed 12M,Direct Debit,4295
+2972,Variable,Credit/Debit Card,2890
+2973,EV Smart,Credit/Debit Card,3260
+2974,Fixed 12M,Direct Debit,4760
+2975,Fixed 12M,Prepayment,3461
+2976,Variable,Direct Debit,2918
+2977,Fixed 12M,Direct Debit,2797
+2978,Variable,Direct Debit,3766
+2979,EV Smart,Direct Debit,2433
+2980,Fixed 12M,Direct Debit,3302
+2981,Fixed 12M,Direct Debit,3766
+2982,Variable,Prepayment,4539
+2983,EV Smart,Direct Debit,4034
+2984,Fixed 24M,Direct Debit,2928
+2985,Variable,Direct Debit,4442
+2986,Fixed 12M,Direct Debit,3260
+2987,Fixed 24M,Prepayment,2511
+2988,Variable,Direct Debit,3362
+2989,Variable,Credit/Debit Card,4650
+2990,Fixed 12M,Direct Debit,3632
+2991,EV Smart,Direct Debit,3510
+2992,EV Smart,Direct Debit,4809
+2993,Fixed 12M,Direct Debit,2354
+2994,Fixed 12M,Direct Debit,2471
+2995,Variable,Direct Debit,2207
+2996,Fixed 12M,Direct Debit,3798
+2997,Fixed 12M,Credit/Debit Card,3633
+2998,Fixed 12M,Direct Debit,4734
+2999,EV Smart,Direct Debit,3694
