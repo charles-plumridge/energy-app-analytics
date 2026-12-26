@@ -1,6 +1,10 @@
 # Energy app analytics: EV registration and customer churn
 
-**Charles Plumridge**
+Charles Plumridge
+
+**Product Analytics | Statistical Inference | Applied Machine Learning**
+
+[EV Registration Clicks](notebooks/1_product_analytics.ipynb) • [Monthly Churn Prediction](notebooks/2_predictive_modeling.ipynb)
 
 Did moving the **Register your EV** button make customers less likely to click it? Can recent app activity help a retention team decide which accounts to review? These two case studies use synthetic data from an energy app to investigate both questions.
 
@@ -30,8 +34,8 @@ Did moving the **Register your EV** button make customers less likely to click i
 
 | Notebook | Focus |
 |---|---|
-| [EV registration clicks](notebooks/1_product_analytics.ipynb) | Compare users at similar stages of app use, follow new downloaders for 30 days and compare app versions during rollout. |
-| [Monthly churn prediction](notebooks/2_predictive_modeling.ipynb) | Compare logistic regression and gradient boosting with simple baselines, then use three months of unseen data to evaluate the retention team's monthly review list. |
+| [Product Analytics: EV Registration Clicks](notebooks/1_product_analytics.ipynb) | Compare users at similar stages of app use, follow new downloaders for 30 days and compare app versions during rollout. |
+| [Applied Machine Learning: Monthly Churn Prediction](notebooks/2_predictive_modeling.ipynb) | Compare logistic regression and gradient boosting with simple baselines, then use three months of unseen data to evaluate the retention team's monthly review list. |
 
 Both notebooks run independently and include executive summaries, saved results and recommendations.
 
